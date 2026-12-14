@@ -1,0 +1,105 @@
+# Disaster-response scenario: earthquake response over a district.
+# Coordinates are fictional but geographically consistent around the base.
+# Urban RF conditions: denser path loss and a less sensitive receiver than the
+# open-field default, which is what makes relay deployment necessary.
+
+mesh:
+  rx_sensitivity_dbm: -100
+  path_loss_exponent: 3.0
+
+mission:
+  id: disaster-response-alpha
+  name: Disaster Response Alpha
+  origin: { lat: 37.7749, lon: -122.4194, alt_msl: 15.0 }
+  base:   { lat: 37.7749, lon: -122.4194, alt_msl: 15.0 }
+  geofence_radius_m: 3000
+  max_altitude_m: 120
+  min_separation_m: 12
+  battery_reserve_fraction: 0.25
+  duration_s: 900
+  autonomous_arming: true
+  charger_at_base: true
+  pois:
+    - id: poi-fire-01
+      name: Structure fire
+      location: { lat: 37.7810, lon: -122.4150, alt_msl: 20 }
+      priority: 9
+      radius_m: 20
+      description: Burning warehouse; observe from above.
+    - id: poi-medical-01
+      name: Field hospital
+      location: { lat: 37.7720, lon: -122.4120, alt_msl: 18 }
+      priority: 8
+      radius_m: 18
+    - id: poi-shelter-01
+      name: Shelter
+      location: { lat: 37.7700, lon: -122.4250, alt_msl: 12 }
+      priority: 6
+      radius_m: 18
+    - id: poi-bridge-01
+      name: Collapsed bridge
+      location: { lat: 37.7800, lon: -122.4260, alt_msl: 10 }
+      priority: 7
+      radius_m: 20
+    - id: poi-power-01
+      name: Substation
+      location: { lat: 37.7680, lon: -122.4180, alt_msl: 14 }
+      priority: 5
+      radius_m: 18
+    - id: poi-water-01
+      name: Water treatment
+      location: { lat: 37.7760, lon: -122.4300, alt_msl: 9 }
+      priority: 4
+      radius_m: 18
+    - id: poi-comms-01
+      name: Comms tower
+      location: { lat: 37.7850, lon: -122.4200, alt_msl: 25 }
+      priority: 6
+      radius_m: 20
+    - id: poi-ridge-01
+      name: Ridge road
+      location: { lat: 37.7650, lon: -122.4100, alt_msl: 40 }
+      priority: 3
+      radius_m: 18
+  hazards:
+    - id: nfz-fire-plume
+      name: Fire plume
+      kind: no_fly
+      center: { lat: 37.7790, lon: -122.4160, alt_msl: 15 }
+      radius_m: 120
+      floor_m: 0
+      ceiling_m: 120
+    - id: obs-tower
+      name: Radio tower
+      kind: obstacle
+      center: { lat: 37.7730, lon: -122.4240, alt_msl: 15 }
+      radius_m: 70
+      floor_m: 0
+      ceiling_m: 90
+  events:
+    - at_s: 180
+      type: inject_poi
+      note: Urgent trapped-person report
+      poi:
+        id: poi-trapped-01
+        name: Trapped person
+        location: { lat: 37.7830, lon: -122.4230, alt_msl: 16 }
+        priority: 10
+        urgent: true
+        radius_m: 15
+        description: Urgent search-and-rescue target.
+    - at_s: 240
+      type: link_outage
+      uav_id: scout-02
+      note: Simulated radio shadow
+    - at_s: 300
+      type: link_restore
+      uav_id: scout-02
+    - at_s: 420
+      type: battery_fault
+      uav_id: scout-03
+      note: Force low battery to exercise RTB
+    - at_s: 520
+      type: uav_failure
+      uav_id: relay-01
+      note: Relay autopilot failure; relay replacement expected

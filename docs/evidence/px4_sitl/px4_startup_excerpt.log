@@ -1,0 +1,8 @@
+INFO  [init] jMAVSim simulator
+WARN  [simulator_mavlink] Please ensure port 4560 is not blocked by a firewall.
+INFO  [commander] LED: open /dev/led0 failed (22)
+WARN  [health_and_arming_checks] Preflight Fail: ekf2 missing data
+pxh> WARN  [health_and_arming_checks] Preflight: GPS fix too low
+pxh> INFO  [commander] [32mReady for takeoff![0m
+INFO  [commander] Armed by external command	
+INFO  [commander] Takeoff detected	

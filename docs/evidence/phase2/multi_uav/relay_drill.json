@@ -1,0 +1,1176 @@
+{
+  "kind": "pure software simulation (RF mesh is modeled, not measured radio)",
+  "result": "PASS",
+  "checks": {
+    "handoff_phases_observed": true,
+    "recovery_recorded": true,
+    "pdr_measured": true,
+    "latency_measured": true,
+    "store_and_forward_used": true,
+    "audit_ok": true
+  },
+  "phases": [
+    {
+      "t_s": 1,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 89,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 448.4999949536364,
+        "n": 0.06784012763831125,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 112,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 124,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 520.499994156842,
+        "n": 0.07855172673909709,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 128,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 129,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 526.4999940904426,
+        "n": 0.07944435999749591,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 132,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 133,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 532.4999940240431,
+        "n": 0.08033699325589473,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 135,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 136,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 538.4999939576436,
+        "n": 0.08122962651429355,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 138,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 139,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 544.4999938912441,
+        "n": 0.08212225977269237,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 141,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 142,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 550.4999938248446,
+        "n": 0.08301489303109119,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 145,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 146,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 556.4999937584452,
+        "n": 0.08390752628949001,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 149,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 150,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 562.4999936920457,
+        "n": 0.08480015954788883,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 152,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 153,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 568.4999936256462,
+        "n": 0.08569279280628765,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 155,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 156,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 574.4999935592467,
+        "n": 0.08658542606468647,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 158,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 159,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 580.4999934928472,
+        "n": 0.08747805932308529,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 162,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 163,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 586.4999934264478,
+        "n": 0.08837069258148411,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 166,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 167,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 592.4999933600483,
+        "n": 0.08926332583988293,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 169,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 170,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 598.4999932936488,
+        "n": 0.09015595909828175,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 172,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 173,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 604.4999932272493,
+        "n": 0.09104859235668057,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 175,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 176,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 610.4999931608498,
+        "n": 0.09194122561507939,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 179,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 180,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 616.4999930944504,
+        "n": 0.09283385887347821,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 183,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 184,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 622.4999930280509,
+        "n": 0.09372649213187703,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 186,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 187,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 628.4999929616514,
+        "n": 0.09461912539027585,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 189,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 190,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 634.4999928952519,
+        "n": 0.09551175864867467,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 192,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 193,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 640.4999928288524,
+        "n": 0.09640439190707349,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 196,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 197,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 646.499992762453,
+        "n": 0.09729702516547231,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 200,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 201,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 652.4999926960535,
+        "n": 0.09818965842387113,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 203,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 204,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 658.499992629654,
+        "n": 0.09908229168226995,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 206,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 207,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 664.4999925632545,
+        "n": 0.09997492494066877,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 209,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 210,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 670.499992496855,
+        "n": 0.10086755819906759,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 213,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 214,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 676.4999924304556,
+        "n": 0.10176019145746641,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 217,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 218,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 682.4999923640561,
+        "n": 0.10265282471586523,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 220,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 221,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 688.4999922976566,
+        "n": 0.10354545797426405,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 223,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 224,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 694.4999922312571,
+        "n": 0.10443809123266287,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 226,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 227,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 700.4999921648576,
+        "n": 0.10533072449106169,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 230,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 231,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 706.4999920984582,
+        "n": 0.10622335774946051,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 234,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 235,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 712.4999920320587,
+        "n": 0.10711599100785933,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 237,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 238,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 718.4999919656592,
+        "n": 0.10800862426625815,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 240,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 241,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 724.4999918992597,
+        "n": 0.10890125752465697,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 243,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 244,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 730.4999918328602,
+        "n": 0.10979389078305579,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 247,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 248,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 736.4999917664608,
+        "n": 0.11068652404145461,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 251,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 252,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 742.4999917000613,
+        "n": 0.11157915729985343,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 254,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 255,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 748.4999916336618,
+        "n": 0.11247179055825225,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 257,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 258,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 754.4999915672623,
+        "n": 0.11336442381665107,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 260,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 261,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 760.4999915008628,
+        "n": 0.11425705707504989,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 264,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 265,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 766.4999914344634,
+        "n": 0.11514969033344871,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 268,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 269,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 772.4999913680639,
+        "n": 0.11604232359184753,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 271,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 272,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 778.4999913016644,
+        "n": 0.11693495685024635,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 274,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 275,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 784.4999912352649,
+        "n": 0.11782759010864517,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 277,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 278,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 790.4999911688654,
+        "n": 0.11872022336704399,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 281,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 282,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 796.499991102466,
+        "n": 0.11961285662544281,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 285,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 286,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 802.4999910360665,
+        "n": 0.12050548988384163,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 288,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 289,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 808.499990969667,
+        "n": 0.12139812314224045,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 291,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 292,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 814.4999909032675,
+        "n": 0.12229075640063927,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 294,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 295,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 820.499990836868,
+        "n": 0.12318338965903809,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 298,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 299,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 826.4999907704686,
+        "n": 0.12407602291743691,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 302,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 303,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 832.4999907040691,
+        "n": 0.12496865617583573,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 305,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 306,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 838.4999906376696,
+        "n": 0.12586128943423455,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 308,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 309,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 844.4999905712701,
+        "n": 0.1267539226926334,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 311,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 312,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 850.4999905048707,
+        "n": 0.12764655595103222,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 315,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 316,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 856.4999904384712,
+        "n": 0.12853918920943105,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 319,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 320,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 862.4999903720717,
+        "n": 0.1294318224678299,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 322,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 323,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 868.4999903056722,
+        "n": 0.13032445572622872,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 325,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 326,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 874.4999902392727,
+        "n": 0.13121708898462756,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 328,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 329,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 880.4999901728733,
+        "n": 0.1321097222430264,
+        "u": 40.0
+      },
+      "recovery_times_s": []
+    },
+    {
+      "t_s": 332,
+      "handoff": "relay-1:commit",
+      "target": {
+        "e": 880.4999901728733,
+        "n": 0.1321097222430264,
+        "u": 40.0
+      },
+      "recovery_times_s": [
+        3.0
+      ]
+    },
+    {
+      "t_s": 337,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": [
+        3.0
+      ]
+    },
+    {
+      "t_s": 338,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 886.4999901064738,
+        "n": 0.13300235550142522,
+        "u": 40.0
+      },
+      "recovery_times_s": [
+        3.0
+      ]
+    },
+    {
+      "t_s": 341,
+      "handoff": "relay-1:commit",
+      "target": {
+        "e": 886.4999901064738,
+        "n": 0.13300235550142522,
+        "u": 40.0
+      },
+      "recovery_times_s": [
+        3.0,
+        3.0
+      ]
+    },
+    {
+      "t_s": 346,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": [
+        3.0,
+        3.0
+      ]
+    },
+    {
+      "t_s": 347,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 892.4999900400743,
+        "n": 0.13389498875982406,
+        "u": 40.0
+      },
+      "recovery_times_s": [
+        3.0,
+        3.0
+      ]
+    },
+    {
+      "t_s": 349,
+      "handoff": "relay-1:commit",
+      "target": {
+        "e": 892.4999900400743,
+        "n": 0.13389498875982406,
+        "u": 40.0
+      },
+      "recovery_times_s": [
+        3.0,
+        3.0,
+        2.0
+      ]
+    },
+    {
+      "t_s": 354,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": [
+        3.0,
+        3.0,
+        2.0
+      ]
+    },
+    {
+      "t_s": 355,
+      "handoff": "relay-1:prepare",
+      "target": {
+        "e": 898.4999899736748,
+        "n": 0.1347876220182229,
+        "u": 40.0
+      },
+      "recovery_times_s": [
+        3.0,
+        3.0,
+        2.0
+      ]
+    },
+    {
+      "t_s": 702,
+      "handoff": "none",
+      "target": null,
+      "recovery_times_s": [
+        3.0,
+        3.0,
+        2.0
+      ]
+    }
+  ],
+  "relays": {
+    "handoff": null,
+    "recovery_times_s": [
+      3.0,
+      3.0,
+      2.0
+    ],
+    "mean_recovery_s": 2.6666666666666665
+  },
+  "mesh": {
+    "nodes": 3,
+    "healthy_nodes": 3,
+    "queued_packets": 0,
+    "unique_sent": 1702,
+    "delivered": 1291,
+    "pdr": 0.7585193889541716,
+    "duplicate_deliveries": 0,
+    "ttl_drops": 411,
+    "no_route_drops": 0,
+    "latency": {
+      "count": 1291.0,
+      "mean_s": 0.20636715724244734,
+      "p95_s": 1.04,
+      "max_s": 2.02
+    }
+  },
+  "metrics": {
+    "time_s": 851.0,
+    "coverage_pct": 0.0,
+    "mission_completion_pct": 0.0,
+    "packet_delivery_ratio": 0.7585,
+    "e2e_latency_mean_s": 0.20636715724244734,
+    "e2e_latency_p95_s": 1.04,
+    "min_uav_separation_m": 722.5,
+    "current_min_separation_m": null,
+    "battery_consumed_wh": 181.904,
+    "relay_recovery_time_s": 2.0,
+    "observations": 0,
+    "fault_events": 0,
+    "commands_sent": 958,
+    "commands_rejected": 0,
+    "commands_deferred": 0,
+    "packets_sent": 1702,
+    "packets_delivered": 1291,
+    "packets_queued": 0,
+    "active_uavs": 2,
+    "airborne_uavs": 0,
+    "samples": 851,
+    "min_uav_separation_over_mission_m": 722.5
+  },
+  "max_queued_packets": 4,
+  "audit": {
+    "ok": true,
+    "errors": []
+  }
+}

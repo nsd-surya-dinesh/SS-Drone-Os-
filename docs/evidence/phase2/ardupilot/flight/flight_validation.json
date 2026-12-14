@@ -1,0 +1,250 @@
+{
+  "result": "PASS",
+  "checks": {
+    "armed": true,
+    "airborne": true,
+    "poi_observed": true,
+    "mission_completed": true,
+    "landed": true,
+    "audit_ok": true
+  },
+  "armed_at_s": 62,
+  "airborne_at_s": 67,
+  "mission_completed_at_s": 92,
+  "max_altitude_m": 30.01,
+  "mission_status": "completed",
+  "pois_observed": 1,
+  "final_vehicle_info": {
+    "connected": true,
+    "system_id": 1,
+    "component_id": 0,
+    "mav_type": "MAV_TYPE_QUADROTOR",
+    "autopilot": "MAV_AUTOPILOT_ARDUPILOTMEGA",
+    "firmware": "MAV_AUTOPILOT_ARDUPILOTMEGA 4.8.0 [MAV_TYPE_QUADROTOR]",
+    "git_hash": "3932353835633334",
+    "mode": "RTL",
+    "armed": false,
+    "landed_state": 1,
+    "gps_valid": true,
+    "satellites": 10,
+    "battery_pct": 76.0,
+    "source_timestamp_s": 1797004833.9976258,
+    "last_status_text": "Disarming motors",
+    "message_counts": {
+      "AHRS": 629,
+      "AHRS2": 629,
+      "ATTITUDE": 787,
+      "AUTOPILOT_VERSION": 1,
+      "BAD_DATA": 3,
+      "BATTERY_STATUS": 315,
+      "COMMAND_ACK": 13,
+      "EKF_STATUS_REPORT": 625,
+      "ESC_TELEMETRY_1_TO_4": 615,
+      "EXTENDED_SYS_STATE": 315,
+      "GLOBAL_POSITION_INT": 787,
+      "GPS_GLOBAL_ORIGIN": 2,
+      "GPS_RAW_INT": 787,
+      "HEARTBEAT": 163,
+      "HOME_POSITION": 2,
+      "LOCAL_POSITION_NED": 472,
+      "MEMINFO": 629,
+      "MISSION_CURRENT": 629,
+      "NAV_CONTROLLER_OUTPUT": 629,
+      "PARAM_VALUE": 40,
+      "POSITION_TARGET_GLOBAL_INT": 224,
+      "POWER_STATUS": 629,
+      "RAW_IMU": 629,
+      "RC_CHANNELS": 629,
+      "SCALED_IMU2": 629,
+      "SCALED_IMU3": 629,
+      "SCALED_PRESSURE": 629,
+      "SCALED_PRESSURE2": 629,
+      "SERVO_OUTPUT_RAW": 629,
+      "SIMSTATE": 629,
+      "STATUSTEXT": 23,
+      "SYSTEM_TIME": 629,
+      "SYS_STATUS": 629,
+      "TERRAIN_REPORT": 629,
+      "TERRAIN_REQUEST": 101,
+      "TIMESYNC": 15,
+      "VFR_HUD": 629,
+      "VIBRATION": 629,
+      "WIND": 472
+    },
+    "command_acks": {
+      "22": 0,
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "home_enu": {
+      "e": 0.008810043654571394,
+      "n": -0.022198496983508963,
+      "u": 0.0900000007897175
+    },
+    "recent_status_texts": [
+      "RC7: SaveWaypoint LOW",
+      "EKF3 IMU0 initialised",
+      "EKF3 IMU1 initialised",
+      "AHRS: EKF3 active",
+      "EKF3 IMU0 tilt alignment complete",
+      "EKF3 IMU1 tilt alignment complete",
+      "EKF3 IMU0 MAG0 initial yaw alignment complete",
+      "EKF3 IMU1 MAG0 initial yaw alignment complete",
+      "GPS 1: probing for u-blox at 230400 baud",
+      "GPS 1: detected u-blox",
+      "EKF3 IMU0 origin set",
+      "Field Elevation Set: 15m",
+      "EKF3 IMU1 origin set",
+      "EKF3 IMU0 is using GPS",
+      "EKF3 IMU1 is using GPS",
+      "Arming motors",
+      "EKF3 IMU1 MAG0 in-flight yaw alignment complete",
+      "EKF3 IMU0 MAG0 in-flight yaw alignment complete",
+      "SIM Hit ground at 0.500427 m/s",
+      "Disarming motors"
+    ],
+    "reconnects": 0,
+    "offboard_setpoints": 0,
+    "mode_transitions": [
+      {
+        "t_s": 2.0,
+        "state": "STABILIZE:False",
+        "custom_mode": 0
+      },
+      {
+        "t_s": 61.0,
+        "state": "GUIDED:False",
+        "custom_mode": 4
+      },
+      {
+        "t_s": 62.0,
+        "state": "GUIDED:True",
+        "custom_mode": 4
+      },
+      {
+        "t_s": 93.0,
+        "state": "LOITER:True",
+        "custom_mode": 5
+      },
+      {
+        "t_s": 93.0,
+        "state": "RTL:True",
+        "custom_mode": 6
+      },
+      {
+        "t_s": 159.0,
+        "state": "RTL:False",
+        "custom_mode": 6
+      }
+    ],
+    "ack_records": [
+      {
+        "t_s": 1.0,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 1.0,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 1.0,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 1.0,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 1.0,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 1.0,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 1.0,
+        "command": 512,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 1.0,
+        "command": 512,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 61.0,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 62.0,
+        "command": 400,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 63.0,
+        "command": 22,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 93.0,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 93.0,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      }
+    ],
+    "offboard_losses": 0,
+    "last_setpoint_s": -Infinity
+  },
+  "metrics": {
+    "time_s": 159.0,
+    "coverage_pct": 100.0,
+    "mission_completion_pct": 100.0,
+    "packet_delivery_ratio": 1.0,
+    "e2e_latency_mean_s": 0.020000000000000014,
+    "e2e_latency_p95_s": 0.02,
+    "min_uav_separation_m": null,
+    "current_min_separation_m": null,
+    "battery_consumed_wh": 76.8,
+    "relay_recovery_time_s": null,
+    "observations": 1,
+    "fault_events": 0,
+    "commands_sent": 33,
+    "commands_rejected": 13,
+    "commands_deferred": 0,
+    "packets_sent": 159,
+    "packets_delivered": 159,
+    "packets_queued": 0,
+    "active_uavs": 1,
+    "airborne_uavs": 0,
+    "samples": 159,
+    "min_uav_separation_over_mission_m": null
+  },
+  "audit_errors": []
+}

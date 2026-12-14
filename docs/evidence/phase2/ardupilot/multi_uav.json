@@ -1,0 +1,683 @@
+{
+  "vehicles": {
+    "sitl-01": {
+      "connected": true,
+      "system_id": 1,
+      "component_id": 0,
+      "mav_type": "MAV_TYPE_QUADROTOR",
+      "autopilot": "MAV_AUTOPILOT_ARDUPILOTMEGA",
+      "firmware": "MAV_AUTOPILOT_ARDUPILOTMEGA 4.8.0 [MAV_TYPE_QUADROTOR]",
+      "git_hash": "3932353835633334",
+      "mode": "STABILIZE",
+      "armed": false,
+      "landed_state": 1,
+      "gps_valid": true,
+      "satellites": 10,
+      "battery_pct": 100.0,
+      "source_timestamp_s": 1797004661.4114952,
+      "last_status_text": "EKF3 IMU1 origin set",
+      "message_counts": {
+        "AHRS": 111,
+        "AHRS2": 111,
+        "ATTITUDE": 140,
+        "AUTOPILOT_VERSION": 1,
+        "BAD_DATA": 3,
+        "BATTERY_STATUS": 56,
+        "COMMAND_ACK": 8,
+        "EKF_STATUS_REPORT": 107,
+        "ESC_TELEMETRY_1_TO_4": 97,
+        "EXTENDED_SYS_STATE": 56,
+        "GLOBAL_POSITION_INT": 140,
+        "GPS_GLOBAL_ORIGIN": 1,
+        "GPS_RAW_INT": 140,
+        "HEARTBEAT": 31,
+        "HOME_POSITION": 1,
+        "MEMINFO": 111,
+        "MISSION_CURRENT": 111,
+        "NAV_CONTROLLER_OUTPUT": 111,
+        "PARAM_VALUE": 24,
+        "POWER_STATUS": 111,
+        "RAW_IMU": 111,
+        "RC_CHANNELS": 111,
+        "SCALED_IMU2": 111,
+        "SCALED_IMU3": 111,
+        "SCALED_PRESSURE": 111,
+        "SCALED_PRESSURE2": 111,
+        "SERVO_OUTPUT_RAW": 111,
+        "SIMSTATE": 111,
+        "STATUSTEXT": 16,
+        "SYSTEM_TIME": 111,
+        "SYS_STATUS": 111,
+        "TERRAIN_REPORT": 111,
+        "TERRAIN_REQUEST": 39,
+        "TIMESYNC": 3,
+        "VFR_HUD": 111,
+        "VIBRATION": 111
+      },
+      "command_acks": {
+        "511": 0,
+        "512": 0
+      },
+      "home_enu": {
+        "e": 2.995016873397205e-10,
+        "n": -0.011099249046003075,
+        "u": 0.10000000075727598
+      },
+      "recent_status_texts": [
+        "Barometer 1 calibration complete",
+        "Barometer 2 calibration complete",
+        "ArduPilot Ready",
+        "RC7: SaveWaypoint LOW",
+        "EKF3 IMU0 initialised",
+        "EKF3 IMU1 initialised",
+        "AHRS: EKF3 active",
+        "EKF3 IMU0 tilt alignment complete",
+        "EKF3 IMU1 tilt alignment complete",
+        "EKF3 IMU0 MAG0 initial yaw alignment complete",
+        "EKF3 IMU1 MAG0 initial yaw alignment complete",
+        "GPS 1: probing for u-blox at 230400 baud",
+        "GPS 1: detected u-blox",
+        "EKF3 IMU0 origin set",
+        "Field Elevation Set: 15m",
+        "EKF3 IMU1 origin set"
+      ],
+      "reconnects": 0,
+      "offboard_setpoints": 0,
+      "mode_transitions": [
+        {
+          "t_s": 2.0,
+          "state": "STABILIZE:False",
+          "custom_mode": 0
+        }
+      ],
+      "ack_records": [
+        {
+          "t_s": 1.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 1.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 1.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 1.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 1.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 1.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 1.0,
+          "command": 512,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 1.0,
+          "command": 512,
+          "result": 0,
+          "progress": 0
+        }
+      ],
+      "offboard_losses": 0,
+      "last_setpoint_s": -Infinity
+    },
+    "sitl-02": {
+      "connected": true,
+      "system_id": 2,
+      "component_id": 0,
+      "mav_type": "MAV_TYPE_QUADROTOR",
+      "autopilot": "MAV_AUTOPILOT_ARDUPILOTMEGA",
+      "firmware": "MAV_AUTOPILOT_ARDUPILOTMEGA 4.8.0 [MAV_TYPE_QUADROTOR]",
+      "git_hash": "3932353835633334",
+      "mode": "STABILIZE",
+      "armed": false,
+      "landed_state": 1,
+      "gps_valid": true,
+      "satellites": 10,
+      "battery_pct": 100.0,
+      "source_timestamp_s": 1797004661.413093,
+      "last_status_text": "EKF3 IMU1 origin set",
+      "message_counts": {
+        "AHRS": 111,
+        "AHRS2": 111,
+        "ATTITUDE": 140,
+        "AUTOPILOT_VERSION": 1,
+        "BAD_DATA": 3,
+        "BATTERY_STATUS": 56,
+        "COMMAND_ACK": 8,
+        "EKF_STATUS_REPORT": 107,
+        "ESC_TELEMETRY_1_TO_4": 97,
+        "EXTENDED_SYS_STATE": 56,
+        "GLOBAL_POSITION_INT": 140,
+        "GPS_GLOBAL_ORIGIN": 1,
+        "GPS_RAW_INT": 140,
+        "HEARTBEAT": 31,
+        "HOME_POSITION": 1,
+        "MEMINFO": 111,
+        "MISSION_CURRENT": 111,
+        "NAV_CONTROLLER_OUTPUT": 111,
+        "PARAM_VALUE": 24,
+        "POWER_STATUS": 111,
+        "RAW_IMU": 111,
+        "RC_CHANNELS": 111,
+        "SCALED_IMU2": 111,
+        "SCALED_IMU3": 111,
+        "SCALED_PRESSURE": 111,
+        "SCALED_PRESSURE2": 111,
+        "SERVO_OUTPUT_RAW": 111,
+        "SIMSTATE": 111,
+        "STATUSTEXT": 16,
+        "SYSTEM_TIME": 111,
+        "SYS_STATUS": 111,
+        "TERRAIN_REPORT": 111,
+        "TERRAIN_REQUEST": 38,
+        "TIMESYNC": 3,
+        "VFR_HUD": 111,
+        "VIBRATION": 111
+      },
+      "command_acks": {
+        "511": 0,
+        "512": 0
+      },
+      "home_enu": {
+        "e": 2.995016873397205e-10,
+        "n": -0.011099249046003075,
+        "u": 0.10000000075727598
+      },
+      "recent_status_texts": [
+        "Barometer 1 calibration complete",
+        "Barometer 2 calibration complete",
+        "ArduPilot Ready",
+        "RC7: SaveWaypoint LOW",
+        "EKF3 IMU0 initialised",
+        "EKF3 IMU1 initialised",
+        "AHRS: EKF3 active",
+        "EKF3 IMU0 tilt alignment complete",
+        "EKF3 IMU1 tilt alignment complete",
+        "EKF3 IMU0 MAG0 initial yaw alignment complete",
+        "EKF3 IMU1 MAG0 initial yaw alignment complete",
+        "GPS 1: probing for u-blox at 230400 baud",
+        "GPS 1: detected u-blox",
+        "EKF3 IMU0 origin set",
+        "Field Elevation Set: 15m",
+        "EKF3 IMU1 origin set"
+      ],
+      "reconnects": 0,
+      "offboard_setpoints": 0,
+      "mode_transitions": [
+        {
+          "t_s": 2.0,
+          "state": "STABILIZE:False",
+          "custom_mode": 0
+        }
+      ],
+      "ack_records": [
+        {
+          "t_s": 2.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 512,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 512,
+          "result": 0,
+          "progress": 0
+        }
+      ],
+      "offboard_losses": 0,
+      "last_setpoint_s": -Infinity
+    },
+    "sitl-03": {
+      "connected": true,
+      "system_id": 3,
+      "component_id": 0,
+      "mav_type": "MAV_TYPE_QUADROTOR",
+      "autopilot": "MAV_AUTOPILOT_ARDUPILOTMEGA",
+      "firmware": "MAV_AUTOPILOT_ARDUPILOTMEGA 4.8.0 [MAV_TYPE_QUADROTOR]",
+      "git_hash": "3932353835633334",
+      "mode": "STABILIZE",
+      "armed": false,
+      "landed_state": 1,
+      "gps_valid": true,
+      "satellites": 10,
+      "battery_pct": 100.0,
+      "source_timestamp_s": 1797004661.4146955,
+      "last_status_text": "EKF3 IMU1 origin set",
+      "message_counts": {
+        "AHRS": 111,
+        "AHRS2": 111,
+        "ATTITUDE": 140,
+        "AUTOPILOT_VERSION": 1,
+        "BAD_DATA": 3,
+        "BATTERY_STATUS": 56,
+        "COMMAND_ACK": 8,
+        "EKF_STATUS_REPORT": 107,
+        "ESC_TELEMETRY_1_TO_4": 97,
+        "EXTENDED_SYS_STATE": 56,
+        "GLOBAL_POSITION_INT": 140,
+        "GPS_GLOBAL_ORIGIN": 1,
+        "GPS_RAW_INT": 140,
+        "HEARTBEAT": 31,
+        "HOME_POSITION": 1,
+        "MEMINFO": 111,
+        "MISSION_CURRENT": 111,
+        "NAV_CONTROLLER_OUTPUT": 111,
+        "PARAM_VALUE": 24,
+        "POWER_STATUS": 111,
+        "RAW_IMU": 111,
+        "RC_CHANNELS": 111,
+        "SCALED_IMU2": 111,
+        "SCALED_IMU3": 111,
+        "SCALED_PRESSURE": 111,
+        "SCALED_PRESSURE2": 111,
+        "SERVO_OUTPUT_RAW": 111,
+        "SIMSTATE": 111,
+        "STATUSTEXT": 16,
+        "SYSTEM_TIME": 111,
+        "SYS_STATUS": 111,
+        "TERRAIN_REPORT": 111,
+        "TERRAIN_REQUEST": 38,
+        "TIMESYNC": 3,
+        "VFR_HUD": 111,
+        "VIBRATION": 111
+      },
+      "command_acks": {
+        "511": 0,
+        "512": 0
+      },
+      "home_enu": {
+        "e": 2.995016873397205e-10,
+        "n": -0.011099249046003075,
+        "u": 0.10000000075727598
+      },
+      "recent_status_texts": [
+        "Barometer 1 calibration complete",
+        "Barometer 2 calibration complete",
+        "ArduPilot Ready",
+        "RC7: SaveWaypoint LOW",
+        "EKF3 IMU0 initialised",
+        "EKF3 IMU1 initialised",
+        "AHRS: EKF3 active",
+        "EKF3 IMU0 tilt alignment complete",
+        "EKF3 IMU1 tilt alignment complete",
+        "EKF3 IMU0 MAG0 initial yaw alignment complete",
+        "EKF3 IMU1 MAG0 initial yaw alignment complete",
+        "GPS 1: probing for u-blox at 230400 baud",
+        "GPS 1: detected u-blox",
+        "EKF3 IMU0 origin set",
+        "Field Elevation Set: 15m",
+        "EKF3 IMU1 origin set"
+      ],
+      "reconnects": 0,
+      "offboard_setpoints": 0,
+      "mode_transitions": [
+        {
+          "t_s": 2.0,
+          "state": "STABILIZE:False",
+          "custom_mode": 0
+        }
+      ],
+      "ack_records": [
+        {
+          "t_s": 2.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 512,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 512,
+          "result": 0,
+          "progress": 0
+        }
+      ],
+      "offboard_losses": 0,
+      "last_setpoint_s": -Infinity
+    },
+    "sitl-04": {
+      "connected": true,
+      "system_id": 4,
+      "component_id": 0,
+      "mav_type": "MAV_TYPE_QUADROTOR",
+      "autopilot": "MAV_AUTOPILOT_ARDUPILOTMEGA",
+      "firmware": "MAV_AUTOPILOT_ARDUPILOTMEGA 4.8.0 [MAV_TYPE_QUADROTOR]",
+      "git_hash": "3932353835633334",
+      "mode": "STABILIZE",
+      "armed": false,
+      "landed_state": 1,
+      "gps_valid": true,
+      "satellites": 10,
+      "battery_pct": 100.0,
+      "source_timestamp_s": 1797004661.4163074,
+      "last_status_text": "EKF3 IMU1 origin set",
+      "message_counts": {
+        "AHRS": 111,
+        "AHRS2": 111,
+        "ATTITUDE": 140,
+        "AUTOPILOT_VERSION": 1,
+        "BAD_DATA": 3,
+        "BATTERY_STATUS": 56,
+        "COMMAND_ACK": 8,
+        "EKF_STATUS_REPORT": 107,
+        "ESC_TELEMETRY_1_TO_4": 97,
+        "EXTENDED_SYS_STATE": 56,
+        "GLOBAL_POSITION_INT": 140,
+        "GPS_GLOBAL_ORIGIN": 1,
+        "GPS_RAW_INT": 140,
+        "HEARTBEAT": 31,
+        "HOME_POSITION": 1,
+        "MEMINFO": 111,
+        "MISSION_CURRENT": 111,
+        "NAV_CONTROLLER_OUTPUT": 111,
+        "PARAM_VALUE": 24,
+        "POWER_STATUS": 111,
+        "RAW_IMU": 111,
+        "RC_CHANNELS": 111,
+        "SCALED_IMU2": 111,
+        "SCALED_IMU3": 111,
+        "SCALED_PRESSURE": 111,
+        "SCALED_PRESSURE2": 111,
+        "SERVO_OUTPUT_RAW": 111,
+        "SIMSTATE": 111,
+        "STATUSTEXT": 16,
+        "SYSTEM_TIME": 111,
+        "SYS_STATUS": 111,
+        "TERRAIN_REPORT": 111,
+        "TERRAIN_REQUEST": 38,
+        "TIMESYNC": 3,
+        "VFR_HUD": 111,
+        "VIBRATION": 111
+      },
+      "command_acks": {
+        "511": 0,
+        "512": 0
+      },
+      "home_enu": {
+        "e": 2.995016873397205e-10,
+        "n": -0.011099249046003075,
+        "u": 0.10000000075727598
+      },
+      "recent_status_texts": [
+        "Barometer 1 calibration complete",
+        "Barometer 2 calibration complete",
+        "ArduPilot Ready",
+        "RC7: SaveWaypoint LOW",
+        "EKF3 IMU0 initialised",
+        "EKF3 IMU1 initialised",
+        "AHRS: EKF3 active",
+        "EKF3 IMU0 tilt alignment complete",
+        "EKF3 IMU1 tilt alignment complete",
+        "EKF3 IMU0 MAG0 initial yaw alignment complete",
+        "EKF3 IMU1 MAG0 initial yaw alignment complete",
+        "GPS 1: probing for u-blox at 230400 baud",
+        "GPS 1: detected u-blox",
+        "EKF3 IMU0 origin set",
+        "Field Elevation Set: 15m",
+        "EKF3 IMU1 origin set"
+      ],
+      "reconnects": 0,
+      "offboard_setpoints": 0,
+      "mode_transitions": [
+        {
+          "t_s": 2.0,
+          "state": "STABILIZE:False",
+          "custom_mode": 0
+        }
+      ],
+      "ack_records": [
+        {
+          "t_s": 2.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 511,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 512,
+          "result": 0,
+          "progress": 0
+        },
+        {
+          "t_s": 2.0,
+          "command": 512,
+          "result": 0,
+          "progress": 0
+        }
+      ],
+      "offboard_losses": 0,
+      "last_setpoint_s": -Infinity
+    }
+  },
+  "system_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "isolation": {
+    "command": "HOLD sitl-01",
+    "approved": true,
+    "ack": {
+      "accepted": true,
+      "reason": "mode LOITER requested"
+    },
+    "modes_before": {
+      "sitl-01": "STABILIZE",
+      "sitl-02": "STABILIZE",
+      "sitl-03": "STABILIZE",
+      "sitl-04": "STABILIZE"
+    },
+    "modes_after": {
+      "sitl-01": "LOITER",
+      "sitl-02": "STABILIZE",
+      "sitl-03": "STABILIZE",
+      "sitl-04": "STABILIZE"
+    }
+  },
+  "unauthorized_arm": {
+    "approved": false,
+    "reasons": [
+      "authorization: scope mission_autonomy not allowed for arm"
+    ]
+  },
+  "fleet": {
+    "time_s": 33.0,
+    "origin": {
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "alt_msl": 15.0
+    },
+    "base_enu": {
+      "e": 0.0,
+      "n": 0.0,
+      "u": 0.0
+    },
+    "uavs": {
+      "sitl-01": {
+        "position": {
+          "e": 2.995016873397205e-10,
+          "n": -0.011099249046003075,
+          "u": 0.10000000075727598
+        },
+        "mode": "standby",
+        "armed": false,
+        "battery_pct": 100.0,
+        "link_quality": 0.999,
+        "route_to_base": true,
+        "assigned_poi": null,
+        "fault_reason": null
+      },
+      "sitl-02": {
+        "position": {
+          "e": 2.995016873397205e-10,
+          "n": -0.011099249046003075,
+          "u": 0.10000000075727598
+        },
+        "mode": "standby",
+        "armed": false,
+        "battery_pct": 100.0,
+        "link_quality": 0.999,
+        "route_to_base": true,
+        "assigned_poi": null,
+        "fault_reason": null
+      },
+      "sitl-03": {
+        "position": {
+          "e": 2.995016873397205e-10,
+          "n": -0.011099249046003075,
+          "u": 0.10000000075727598
+        },
+        "mode": "standby",
+        "armed": false,
+        "battery_pct": 100.0,
+        "link_quality": 0.999,
+        "route_to_base": true,
+        "assigned_poi": null,
+        "fault_reason": null
+      },
+      "sitl-04": {
+        "position": {
+          "e": 2.995016873397205e-10,
+          "n": -0.011099249046003075,
+          "u": 0.10000000075727598
+        },
+        "mode": "standby",
+        "armed": false,
+        "battery_pct": 100.0,
+        "link_quality": 0.999,
+        "route_to_base": true,
+        "assigned_poi": null,
+        "fault_reason": null
+      }
+    },
+    "pois": {},
+    "hazards": {}
+  },
+  "failures": [],
+  "result": "PASS"
+}

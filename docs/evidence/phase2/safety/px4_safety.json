@@ -1,0 +1,572 @@
+{
+  "backend": "px4",
+  "hold": {
+    "accepted": [
+      true
+    ],
+    "mission_status": "paused",
+    "mode_after": "LOITER",
+    "offboard_losses": 1
+  },
+  "resume": {
+    "offboard_reentered": true,
+    "mission_status": "running"
+  },
+  "final": {
+    "connected": true,
+    "system_id": 1,
+    "component_id": 0,
+    "mav_type": "MAV_TYPE_QUADROTOR",
+    "autopilot": "MAV_AUTOPILOT_PX4",
+    "firmware": "MAV_AUTOPILOT_PX4 1.14.3 [MAV_TYPE_QUADROTOR]",
+    "git_hash": "000000efcdb4ac1d",
+    "mode": "LOITER",
+    "armed": false,
+    "landed_state": 1,
+    "gps_valid": true,
+    "satellites": 10,
+    "battery_pct": 72.0,
+    "source_timestamp_s": 1797007063.9552069,
+    "last_status_text": "",
+    "message_counts": {
+      "ALTITUDE": 741,
+      "ATTITUDE": 371,
+      "ATTITUDE_QUATERNION": 3703,
+      "ATTITUDE_TARGET": 741,
+      "AUTOPILOT_VERSION": 1,
+      "BATTERY_STATUS": 149,
+      "COMMAND_ACK": 15,
+      "ESTIMATOR_STATUS": 75,
+      "EXTENDED_SYS_STATE": 149,
+      "GLOBAL_POSITION_INT": 370,
+      "GPS_RAW_INT": 370,
+      "HEARTBEAT": 74,
+      "HIGHRES_IMU": 3703,
+      "HOME_POSITION": 38,
+      "LOCAL_POSITION_NED": 2221,
+      "ODOMETRY": 2221,
+      "OPEN_DRONE_ID_LOCATION": 75,
+      "OPEN_DRONE_ID_SYSTEM": 74,
+      "PING": 75,
+      "POSITION_TARGET_GLOBAL_INT": 495,
+      "POSITION_TARGET_LOCAL_NED": 741,
+      "SCALED_PRESSURE": 75,
+      "SERVO_OUTPUT_RAW": 741,
+      "SYSTEM_TIME": 75,
+      "SYS_STATUS": 371,
+      "TIMESYNC": 741,
+      "UNKNOWN_290": 741,
+      "UNKNOWN_291": 741,
+      "UNKNOWN_380": 74,
+      "UNKNOWN_410": 32,
+      "UNKNOWN_411": 25,
+      "UNKNOWN_8": 75,
+      "UTM_GLOBAL_POSITION": 74,
+      "VFR_HUD": 296,
+      "VIBRATION": 37
+    },
+    "command_acks": {
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "home_enu": {
+      "e": -0.007549550663216003,
+      "n": 3.417232087576938e-10,
+      "u": -0.002000001365371016
+    },
+    "recent_status_texts": [],
+    "reconnects": 0,
+    "offboard_setpoints": 129,
+    "mode_transitions": [
+      {
+        "t_s": 1.1,
+        "state": "LOITER:False",
+        "custom_mode": 50593792
+      },
+      {
+        "t_s": 7.0,
+        "state": "LOITER:True",
+        "custom_mode": 50593792
+      },
+      {
+        "t_s": 10.0,
+        "state": "OFFBOARD:True",
+        "custom_mode": 393216
+      },
+      {
+        "t_s": 13.9,
+        "state": "LOITER:True",
+        "custom_mode": 50593792
+      },
+      {
+        "t_s": 15.8,
+        "state": "OFFBOARD:True",
+        "custom_mode": 393216
+      },
+      {
+        "t_s": 26.4,
+        "state": "RTL:True",
+        "custom_mode": 84148224
+      },
+      {
+        "t_s": 72.8,
+        "state": "LOITER:False",
+        "custom_mode": 50593792
+      }
+    ],
+    "ack_records": [
+      {
+        "t_s": 0.2,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 512,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 512,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 6.2,
+        "command": 400,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 9.3,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 13.1,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 13.1,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 15.1,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 25.6,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 25.6,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      }
+    ],
+    "offboard_losses": 2,
+    "last_setpoint_s": -Infinity
+  },
+  "mission": {
+    "mission_id": "px4-live",
+    "status": "completed",
+    "started_at_s": 0.0,
+    "finished_at_s": 25.500000000000092,
+    "pois_total": 1,
+    "pois_observed": 1,
+    "coverage_pct": 100.0,
+    "completion_pct": 100.0,
+    "observations": 1,
+    "assignments": {},
+    "preemptions": 0,
+    "camera_detections": 0,
+    "abort_reason": ""
+  },
+  "audit": {
+    "ok": true,
+    "errors": [],
+    "acks": 133,
+    "bypasses": []
+  },
+  "timeline": [
+    {
+      "t_s": 0.1,
+      "mode": "",
+      "armed": false,
+      "alt_m": 0.0,
+      "offboard_losses": 0,
+      "battery_pct": 100.0,
+      "mission": "running"
+    },
+    {
+      "t_s": 2.1,
+      "mode": "LOITER",
+      "armed": false,
+      "alt_m": -0.001,
+      "offboard_losses": 0,
+      "battery_pct": 100.0,
+      "mission": "running"
+    },
+    {
+      "t_s": 4.1,
+      "mode": "LOITER",
+      "armed": false,
+      "alt_m": 0.001,
+      "offboard_losses": 0,
+      "battery_pct": 100.0,
+      "mission": "running"
+    },
+    {
+      "t_s": 6.1,
+      "mode": "LOITER",
+      "armed": false,
+      "alt_m": 0.004,
+      "offboard_losses": 0,
+      "battery_pct": 100.0,
+      "mission": "running"
+    },
+    {
+      "t_s": 8.1,
+      "mode": "LOITER",
+      "armed": true,
+      "alt_m": 0.001,
+      "offboard_losses": 0,
+      "battery_pct": 98.0,
+      "mission": "running"
+    },
+    {
+      "t_s": 10.1,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": -0.004,
+      "offboard_losses": 0,
+      "battery_pct": 97.0,
+      "mission": "running"
+    },
+    {
+      "t_s": 12.1,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": 0.586,
+      "offboard_losses": 0,
+      "battery_pct": 100.0,
+      "mission": "running"
+    },
+    {
+      "t_s": 14.1,
+      "mode": "LOITER",
+      "armed": true,
+      "alt_m": 5.265,
+      "offboard_losses": 1,
+      "battery_pct": 96.0,
+      "mission": "paused"
+    },
+    {
+      "t_s": 16.1,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": 5.415,
+      "offboard_losses": 1,
+      "battery_pct": 99.0,
+      "mission": "running"
+    },
+    {
+      "t_s": 18.1,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": 12.139,
+      "offboard_losses": 1,
+      "battery_pct": 93.0,
+      "mission": "running"
+    },
+    {
+      "t_s": 20.1,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": 18.405,
+      "offboard_losses": 1,
+      "battery_pct": 89.0,
+      "mission": "running"
+    },
+    {
+      "t_s": 22.1,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": 24.476,
+      "offboard_losses": 1,
+      "battery_pct": 90.0,
+      "mission": "running"
+    },
+    {
+      "t_s": 24.1,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": 29.303,
+      "offboard_losses": 1,
+      "battery_pct": 82.0,
+      "mission": "running"
+    },
+    {
+      "t_s": 26.1,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": 29.657,
+      "offboard_losses": 1,
+      "battery_pct": 79.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 28.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 30.222,
+      "offboard_losses": 2,
+      "battery_pct": 76.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 30.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 30.07,
+      "offboard_losses": 2,
+      "battery_pct": 72.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 32.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.839,
+      "offboard_losses": 2,
+      "battery_pct": 68.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 34.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.617,
+      "offboard_losses": 2,
+      "battery_pct": 66.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 36.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.733,
+      "offboard_losses": 2,
+      "battery_pct": 62.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 38.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.854,
+      "offboard_losses": 2,
+      "battery_pct": 61.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 40.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.956,
+      "offboard_losses": 2,
+      "battery_pct": 61.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 42.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.922,
+      "offboard_losses": 2,
+      "battery_pct": 60.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 44.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 27.228,
+      "offboard_losses": 2,
+      "battery_pct": 61.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 46.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 23.948,
+      "offboard_losses": 2,
+      "battery_pct": 61.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 48.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 20.991,
+      "offboard_losses": 2,
+      "battery_pct": 61.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 50.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 18.052,
+      "offboard_losses": 2,
+      "battery_pct": 61.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 52.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 15.125,
+      "offboard_losses": 2,
+      "battery_pct": 61.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 54.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 12.15,
+      "offboard_losses": 2,
+      "battery_pct": 62.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 56.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 10.521,
+      "offboard_losses": 2,
+      "battery_pct": 59.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 58.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 7.973,
+      "offboard_losses": 2,
+      "battery_pct": 61.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 60.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 5.955,
+      "offboard_losses": 2,
+      "battery_pct": 61.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 62.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 4.37,
+      "offboard_losses": 2,
+      "battery_pct": 61.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 64.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 2.973,
+      "offboard_losses": 2,
+      "battery_pct": 61.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 66.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 1.57,
+      "offboard_losses": 2,
+      "battery_pct": 61.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 68.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 0.174,
+      "offboard_losses": 2,
+      "battery_pct": 61.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 70.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": -0.237,
+      "offboard_losses": 2,
+      "battery_pct": 53.0,
+      "mission": "completed"
+    },
+    {
+      "t_s": 72.1,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": -0.008,
+      "offboard_losses": 2,
+      "battery_pct": 50.0,
+      "mission": "completed"
+    }
+  ],
+  "failures": [],
+  "result": "PASS"
+}

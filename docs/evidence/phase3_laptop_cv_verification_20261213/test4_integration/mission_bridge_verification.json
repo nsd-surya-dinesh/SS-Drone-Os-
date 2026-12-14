@@ -1,0 +1,152 @@
+{
+  "real_event_id": "vis-scout-01-000001",
+  "real_event_source_type": "RECORDED_VIDEO",
+  "real_event_review": "CONFIRMED",
+  "real_event_confidence": 0.78,
+  "real_event_location": {
+    "lat": 37.77489999987701,
+    "lon": -122.41957025985371,
+    "alt_msl": 27.000017615035176,
+    "accuracy_note": "telemetry-coupled; not a ground projection"
+  },
+  "policy": {
+    "enabled": true,
+    "min_confidence": 0.75,
+    "require_operator_review": true,
+    "reject_simulated_sources": true,
+    "urgent_types": [
+      "VISIBLE_FIRE_INDICATED",
+      "SMOKE_INDICATED"
+    ]
+  },
+  "mission_status": "running",
+  "pois_after": [
+    "cv-vis-scout-01-000001",
+    "poi-bridge-01",
+    "poi-comms-01",
+    "poi-fire-01",
+    "poi-medical-01",
+    "poi-power-01",
+    "poi-ridge-01",
+    "poi-shelter-01",
+    "poi-water-01"
+  ],
+  "hal_send_command_awaited": 0,
+  "hal_send_setpoint_awaited": 0,
+  "results": {
+    "unreviewed_pending_rejected": {
+      "safety_approved": false,
+      "safety_checks": {
+        "finite_values": "pass",
+        "confidence": "pass",
+        "not_stale": "pass",
+        "location_valid": "pass",
+        "operator_review": "fail",
+        "source_type_known": "pass"
+      },
+      "safety_reasons": [
+        "operator_review: review status PENDING"
+      ],
+      "bridge_action": "rejected",
+      "bridge_reason": "operator_review: review status PENDING",
+      "poi_id": null
+    },
+    "simulated_rejected_by_policy": {
+      "safety_approved": true,
+      "safety_checks": {
+        "finite_values": "pass",
+        "confidence": "pass",
+        "not_stale": "pass",
+        "location_valid": "pass",
+        "operator_review": "pass",
+        "source_type_known": "pass"
+      },
+      "safety_reasons": [],
+      "bridge_action": "rejected",
+      "bridge_reason": "simulated source cannot propose mission action",
+      "poi_id": null
+    },
+    "reviewed_recorded_accepted": {
+      "safety_approved": true,
+      "safety_checks": {
+        "finite_values": "pass",
+        "confidence": "pass",
+        "not_stale": "pass",
+        "location_valid": "pass",
+        "operator_review": "pass",
+        "source_type_known": "pass"
+      },
+      "safety_reasons": [],
+      "bridge_action": "accepted",
+      "bridge_reason": "visual PoI injected for allocation",
+      "poi_id": "cv-vis-scout-01-000001"
+    },
+    "stale_event_rejected": {
+      "safety_approved": false,
+      "safety_checks": {
+        "finite_values": "pass",
+        "confidence": "pass",
+        "not_stale": "fail",
+        "location_valid": "pass",
+        "operator_review": "pass",
+        "source_type_known": "pass"
+      },
+      "safety_reasons": [
+        "not_stale: capture 5.0s old"
+      ],
+      "bridge_action": "rejected",
+      "bridge_reason": "not_stale: capture 5.0s old",
+      "poi_id": null
+    },
+    "low_confidence_rejected": {
+      "safety_approved": true,
+      "safety_checks": {
+        "finite_values": "pass",
+        "confidence": "pass",
+        "not_stale": "pass",
+        "location_valid": "pass",
+        "operator_review": "pass",
+        "source_type_known": "pass"
+      },
+      "safety_reasons": [],
+      "bridge_action": "rejected",
+      "bridge_reason": "confidence below policy threshold",
+      "poi_id": null
+    },
+    "no_location_rejected": {
+      "safety_approved": false,
+      "safety_checks": {
+        "finite_values": "pass",
+        "confidence": "pass",
+        "not_stale": "pass",
+        "location_valid": "fail",
+        "operator_review": "pass",
+        "source_type_known": "pass"
+      },
+      "safety_reasons": [
+        "location_valid: no valid, timestamp-aligned telemetry location"
+      ],
+      "bridge_action": "rejected",
+      "bridge_reason": "location_valid: no valid, timestamp-aligned telemetry location",
+      "poi_id": null
+    },
+    "nan_confidence_rejected": {
+      "safety_approved": false,
+      "safety_checks": {
+        "finite_values": "fail",
+        "confidence": "fail",
+        "not_stale": "pass",
+        "location_valid": "pass",
+        "operator_review": "pass",
+        "source_type_known": "pass"
+      },
+      "safety_reasons": [
+        "finite_values",
+        "confidence: confidence outside [0,1]"
+      ],
+      "bridge_action": "rejected",
+      "bridge_reason": "finite_values; confidence: confidence outside [0,1]",
+      "poi_id": null
+    }
+  }
+}

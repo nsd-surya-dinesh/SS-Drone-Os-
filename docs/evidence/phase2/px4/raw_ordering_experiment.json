@@ -1,0 +1,257 @@
+{
+  "setpoints": 135,
+  "alt_min": -0.005,
+  "alt_max": 12.014,
+  "events": [
+    {
+      "t_s": 1.012,
+      "kind": "heartbeat",
+      "main": 4,
+      "mode_name": "LOITER",
+      "armed": false
+    },
+    {
+      "t_s": 2.001,
+      "kind": "arm_requested"
+    },
+    {
+      "t_s": 2.01,
+      "kind": "heartbeat",
+      "main": 4,
+      "mode_name": "LOITER",
+      "armed": false
+    },
+    {
+      "t_s": 2.016,
+      "kind": "ack",
+      "command": 400,
+      "result": 0
+    },
+    {
+      "t_s": 3.014,
+      "kind": "heartbeat",
+      "main": 4,
+      "mode_name": "LOITER",
+      "armed": true
+    },
+    {
+      "t_s": 4.005,
+      "kind": "heartbeat",
+      "main": 4,
+      "mode_name": "LOITER",
+      "armed": true
+    },
+    {
+      "t_s": 5.009,
+      "kind": "heartbeat",
+      "main": 4,
+      "mode_name": "LOITER",
+      "armed": true
+    },
+    {
+      "t_s": 6.01,
+      "kind": "heartbeat",
+      "main": 4,
+      "mode_name": "LOITER",
+      "armed": true
+    },
+    {
+      "t_s": 7.009,
+      "kind": "heartbeat",
+      "main": 4,
+      "mode_name": "LOITER",
+      "armed": true
+    },
+    {
+      "t_s": 8.002,
+      "kind": "offboard_requested",
+      "setpoints_before_request": 10
+    },
+    {
+      "t_s": 8.008,
+      "kind": "heartbeat",
+      "main": 4,
+      "mode_name": "LOITER",
+      "armed": true
+    },
+    {
+      "t_s": 8.024,
+      "kind": "ack",
+      "command": 176,
+      "result": 0
+    },
+    {
+      "t_s": 9.012,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 6.2,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 11.062,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 12.063,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 13.061,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 14.06,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 15.059,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 16.056,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 17.063,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 18.059,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 18.999,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 19.996,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 21.003,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 22.002,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 22.999,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 24.001,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 24.999,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 26.003,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 27.056,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 28.051,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 29.053,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 30.058,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 31.056,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 32.057,
+      "kind": "heartbeat",
+      "main": 6,
+      "mode_name": "OFFBOARD",
+      "armed": true
+    },
+    {
+      "t_s": 33.046,
+      "kind": "done",
+      "setpoints": 135
+    }
+  ]
+}

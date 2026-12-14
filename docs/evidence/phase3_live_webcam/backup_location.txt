@@ -1,0 +1,3 @@
+timestamp: 20261213_130651
+zip: C:\Users\surya\AppData\Local\Temp\opencode\ss_drone_stage3_backup_20261213_130651.zip
+bytes: 851411

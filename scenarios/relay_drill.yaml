@@ -1,0 +1,39 @@
+# Relay drill: a lone scout flies beyond radio range, forcing a dynamic relay
+# handoff. Urban RF profile as in the disaster scenario.
+
+mesh:
+  rx_sensitivity_dbm: -95
+  path_loss_exponent: 3.0
+  shadow_sigma_db: 0.0
+  loss_curve_db: 2.0
+
+fleet:
+  uavs:
+    - id: scout-1
+      role: scout
+      cruise_speed_mps: 12
+      capacity_wh: 320
+      reserve_fraction: 0.2
+    - id: relay-1
+      role: relay
+      cruise_speed_mps: 10
+      capacity_wh: 380
+      reserve_fraction: 0.2
+
+mission:
+  id: relay-drill
+  name: Relay drill
+  origin: { lat: 37.7749, lon: -122.4194, alt_msl: 15.0 }
+  base:   { lat: 37.7749, lon: -122.4194, alt_msl: 15.0 }
+  geofence_radius_m: 3000
+  max_altitude_m: 120
+  min_separation_m: 12
+  battery_reserve_fraction: 0.2
+  duration_s: 700
+  autonomous_arming: true
+  pois:
+    - id: far-poi
+      name: Distant sensor
+      location: { lat: 37.7749, lon: -122.3914, alt_msl: 15.0 }
+      priority: 5
+      radius_m: 20

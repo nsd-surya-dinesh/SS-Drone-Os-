@@ -1,0 +1,533 @@
+[
+  {
+    "t": 5,
+    "armed": false,
+    "mode": "standby",
+    "z": 0.0,
+    "vehicle_mode": "STABILIZE",
+    "landed_state": 1,
+    "acks": {
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "EKF3 IMU0 initialised",
+      "EKF3 IMU1 initialised",
+      "AHRS: EKF3 active"
+    ]
+  },
+  {
+    "t": 10,
+    "armed": false,
+    "mode": "standby",
+    "z": 0.1,
+    "vehicle_mode": "STABILIZE",
+    "landed_state": 1,
+    "acks": {
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "EKF3 IMU1 MAG0 initial yaw alignment complete",
+      "GPS 1: probing for u-blox at 230400 baud",
+      "GPS 1: detected u-blox"
+    ]
+  },
+  {
+    "t": 15,
+    "armed": false,
+    "mode": "standby",
+    "z": 0.1,
+    "vehicle_mode": "STABILIZE",
+    "landed_state": 1,
+    "acks": {
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "EKF3 IMU1 MAG0 initial yaw alignment complete",
+      "GPS 1: probing for u-blox at 230400 baud",
+      "GPS 1: detected u-blox"
+    ]
+  },
+  {
+    "t": 20,
+    "armed": false,
+    "mode": "standby",
+    "z": 0.1,
+    "vehicle_mode": "STABILIZE",
+    "landed_state": 1,
+    "acks": {
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "EKF3 IMU0 origin set",
+      "Field Elevation Set: 15m",
+      "EKF3 IMU1 origin set"
+    ]
+  },
+  {
+    "t": 25,
+    "armed": false,
+    "mode": "standby",
+    "z": 0.1,
+    "vehicle_mode": "STABILIZE",
+    "landed_state": 1,
+    "acks": {
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "EKF3 IMU0 origin set",
+      "Field Elevation Set: 15m",
+      "EKF3 IMU1 origin set"
+    ]
+  },
+  {
+    "t": 30,
+    "armed": false,
+    "mode": "standby",
+    "z": 0.1,
+    "vehicle_mode": "STABILIZE",
+    "landed_state": 1,
+    "acks": {
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "EKF3 IMU0 origin set",
+      "Field Elevation Set: 15m",
+      "EKF3 IMU1 origin set"
+    ]
+  },
+  {
+    "t": 35,
+    "armed": false,
+    "mode": "standby",
+    "z": 0.1,
+    "vehicle_mode": "STABILIZE",
+    "landed_state": 1,
+    "acks": {
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "EKF3 IMU0 origin set",
+      "Field Elevation Set: 15m",
+      "EKF3 IMU1 origin set"
+    ]
+  },
+  {
+    "t": 40,
+    "armed": false,
+    "mode": "standby",
+    "z": 0.1,
+    "vehicle_mode": "STABILIZE",
+    "landed_state": 1,
+    "acks": {
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "EKF3 IMU0 origin set",
+      "Field Elevation Set: 15m",
+      "EKF3 IMU1 origin set"
+    ]
+  },
+  {
+    "t": 45,
+    "armed": false,
+    "mode": "standby",
+    "z": 0.09,
+    "vehicle_mode": "STABILIZE",
+    "landed_state": 1,
+    "acks": {
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "EKF3 IMU1 origin set",
+      "EKF3 IMU0 is using GPS",
+      "EKF3 IMU1 is using GPS"
+    ]
+  },
+  {
+    "t": 50,
+    "armed": false,
+    "mode": "standby",
+    "z": 0.09,
+    "vehicle_mode": "STABILIZE",
+    "landed_state": 1,
+    "acks": {
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "EKF3 IMU1 origin set",
+      "EKF3 IMU0 is using GPS",
+      "EKF3 IMU1 is using GPS"
+    ]
+  },
+  {
+    "t": 55,
+    "armed": false,
+    "mode": "standby",
+    "z": 0.09,
+    "vehicle_mode": "STABILIZE",
+    "landed_state": 1,
+    "acks": {
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "EKF3 IMU1 origin set",
+      "EKF3 IMU0 is using GPS",
+      "EKF3 IMU1 is using GPS"
+    ]
+  },
+  {
+    "t": 60,
+    "event": "operator_arm",
+    "accepted": [
+      true
+    ]
+  },
+  {
+    "t": 60,
+    "armed": false,
+    "mode": "standby",
+    "z": 0.09,
+    "vehicle_mode": "STABILIZE",
+    "landed_state": 1,
+    "acks": {
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "EKF3 IMU1 origin set",
+      "EKF3 IMU0 is using GPS",
+      "EKF3 IMU1 is using GPS"
+    ]
+  },
+  {
+    "t": 65,
+    "armed": true,
+    "mode": "flying",
+    "z": 0.23,
+    "vehicle_mode": "GUIDED",
+    "landed_state": 3,
+    "acks": {
+      "22": 0,
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "EKF3 IMU0 is using GPS",
+      "EKF3 IMU1 is using GPS",
+      "Arming motors"
+    ]
+  },
+  {
+    "t": 70,
+    "armed": true,
+    "mode": "flying",
+    "z": 11.14,
+    "vehicle_mode": "GUIDED",
+    "landed_state": 2,
+    "acks": {
+      "22": 0,
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "Arming motors",
+      "EKF3 IMU1 MAG0 in-flight yaw alignment complete",
+      "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+    ]
+  },
+  {
+    "t": 75,
+    "armed": true,
+    "mode": "flying",
+    "z": 23.63,
+    "vehicle_mode": "GUIDED",
+    "landed_state": 2,
+    "acks": {
+      "22": 0,
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "Arming motors",
+      "EKF3 IMU1 MAG0 in-flight yaw alignment complete",
+      "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+    ]
+  },
+  {
+    "t": 80,
+    "armed": true,
+    "mode": "flying",
+    "z": 29.77,
+    "vehicle_mode": "GUIDED",
+    "landed_state": 2,
+    "acks": {
+      "22": 0,
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "Arming motors",
+      "EKF3 IMU1 MAG0 in-flight yaw alignment complete",
+      "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+    ]
+  },
+  {
+    "t": 85,
+    "armed": true,
+    "mode": "flying",
+    "z": 29.89,
+    "vehicle_mode": "GUIDED",
+    "landed_state": 2,
+    "acks": {
+      "22": 0,
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "Arming motors",
+      "EKF3 IMU1 MAG0 in-flight yaw alignment complete",
+      "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+    ]
+  },
+  {
+    "t": 90,
+    "armed": true,
+    "mode": "flying",
+    "z": 29.97,
+    "vehicle_mode": "GUIDED",
+    "landed_state": 2,
+    "acks": {
+      "22": 0,
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "Arming motors",
+      "EKF3 IMU1 MAG0 in-flight yaw alignment complete",
+      "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+    ]
+  },
+  {
+    "t": 95,
+    "armed": true,
+    "mode": "rtl",
+    "z": 30.0,
+    "vehicle_mode": "RTL",
+    "landed_state": 2,
+    "acks": {
+      "22": 0,
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "Arming motors",
+      "EKF3 IMU1 MAG0 in-flight yaw alignment complete",
+      "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+    ]
+  },
+  {
+    "t": 100,
+    "armed": true,
+    "mode": "rtl",
+    "z": 30.01,
+    "vehicle_mode": "RTL",
+    "landed_state": 2,
+    "acks": {
+      "22": 0,
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "Arming motors",
+      "EKF3 IMU1 MAG0 in-flight yaw alignment complete",
+      "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+    ]
+  },
+  {
+    "t": 105,
+    "armed": true,
+    "mode": "rtl",
+    "z": 29.99,
+    "vehicle_mode": "RTL",
+    "landed_state": 2,
+    "acks": {
+      "22": 0,
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "Arming motors",
+      "EKF3 IMU1 MAG0 in-flight yaw alignment complete",
+      "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+    ]
+  },
+  {
+    "t": 110,
+    "armed": true,
+    "mode": "rtl",
+    "z": 29.99,
+    "vehicle_mode": "RTL",
+    "landed_state": 2,
+    "acks": {
+      "22": 0,
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "Arming motors",
+      "EKF3 IMU1 MAG0 in-flight yaw alignment complete",
+      "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+    ]
+  },
+  {
+    "t": 115,
+    "armed": true,
+    "mode": "rtl",
+    "z": 29.98,
+    "vehicle_mode": "RTL",
+    "landed_state": 2,
+    "acks": {
+      "22": 0,
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "Arming motors",
+      "EKF3 IMU1 MAG0 in-flight yaw alignment complete",
+      "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+    ]
+  },
+  {
+    "t": 120,
+    "armed": true,
+    "mode": "rtl",
+    "z": 30.0,
+    "vehicle_mode": "RTL",
+    "landed_state": 2,
+    "acks": {
+      "22": 0,
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "Arming motors",
+      "EKF3 IMU1 MAG0 in-flight yaw alignment complete",
+      "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+    ]
+  },
+  {
+    "t": 125,
+    "armed": true,
+    "mode": "rtl",
+    "z": 26.52,
+    "vehicle_mode": "RTL",
+    "landed_state": 4,
+    "acks": {
+      "22": 0,
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "Arming motors",
+      "EKF3 IMU1 MAG0 in-flight yaw alignment complete",
+      "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+    ]
+  },
+  {
+    "t": 130,
+    "armed": true,
+    "mode": "rtl",
+    "z": 19.06,
+    "vehicle_mode": "RTL",
+    "landed_state": 4,
+    "acks": {
+      "22": 0,
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "Arming motors",
+      "EKF3 IMU1 MAG0 in-flight yaw alignment complete",
+      "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+    ]
+  },
+  {
+    "t": 135,
+    "armed": true,
+    "mode": "rtl",
+    "z": 11.56,
+    "vehicle_mode": "RTL",
+    "landed_state": 4,
+    "acks": {
+      "22": 0,
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "Arming motors",
+      "EKF3 IMU1 MAG0 in-flight yaw alignment complete",
+      "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+    ]
+  },
+  {
+    "t": 140,
+    "armed": true,
+    "mode": "rtl",
+    "z": 8.5,
+    "vehicle_mode": "RTL",
+    "landed_state": 4,
+    "acks": {
+      "22": 0,
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "texts": [
+      "Arming motors",
+      "EKF3 IMU1 MAG0 in-flight yaw alignment complete",
+      "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+    ]
+  }
+]

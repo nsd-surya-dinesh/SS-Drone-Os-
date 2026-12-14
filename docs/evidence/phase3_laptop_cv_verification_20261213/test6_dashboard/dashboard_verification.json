@@ -1,0 +1,23 @@
+{
+  "renders": {
+    "recorded_reviewed_event": "[RECORDED_VIDEO] vis-scout-01-000001 VISIBLE_FIRE_INDICATED class=visible_fire conf=0.78 track=2 box=(10,10)->(39,39) loc=37.774900,-122.419570 review=CONFIRMED model=synthetic-shape-v0",
+    "simulated_event": "[SIMULATED] vis-scout-01-000001 VISIBLE_FIRE_INDICATED class=visible_fire conf=0.78 track=2 box=(10,10)->(39,39) loc=37.774900,-122.419570 review=CONFIRMED model=synthetic-shape-v0",
+    "network_event": "[RECORDED_VIDEO] net-e001 PERSON_DETECTED class=person conf=0.90 track=None box=none loc=37.774900,-122.419400 review=PENDING model=test-v0",
+    "health": "CV source=[RECORDED_VIDEO] camera=OK inference=OK captured=120 processed=40 dropped=80 events=1 fps=3.261 p50=2.171ms p95=3.38ms cpu=None% ram=NoneMB temp=NoneC",
+    "live_health": "CV source=[RECORDED_VIDEO] camera=OK inference=OK captured=6 processed=2 dropped=4 events=1 fps=19.799 p50=2.854ms p95=2.666ms cpu=None% ram=NoneMB temp=NoneC"
+  },
+  "checks": {
+    "detection_boxes_shown": true,
+    "track_ids_shown": true,
+    "confidence_shown": true,
+    "event_classification_shown": true,
+    "provenance_recorded_label": true,
+    "provenance_simulated_label": true,
+    "provenance_physical_camera_label_defined": true,
+    "connection_status_shown": true,
+    "event_history_present": true,
+    "safety_review_status_shown": true,
+    "annotated_overlay_saved": true,
+    "annotated_overlay_bytes": 8705
+  }
+}

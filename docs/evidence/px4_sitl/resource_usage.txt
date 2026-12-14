@@ -1,0 +1,7 @@
+px4 running: 1
+    PID %CPU %MEM   RSS     ELAPSED COMMAND
+    476  124  0.1  9396       01:10 px4
+    674  8.1  1.8 146656      01:09 java
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       516Mi       4.9Gi       4.0Mi       2.2Gi       6.9Gi
+Swap:          2.0Gi          0B       2.0Gi

@@ -1,0 +1,60 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+runs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+env/
+build/
+dist/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+secrets/
+credentials/
+
+# Runtime and generated data
+runs/
+*.tmp
+*.cache
+# Evidence logs are intentional artifacts; keep them when under docs/evidence.
+*.log
+!docs/evidence/**/*.log
+
+# Temporary binary stream capture preserved locally but not published.
+docs/evidence/phase3_live_demo_20261213_115509/annotated_stream.bin
+
+# Historical implementation backups are preserved locally but not published.
+docs/evidence/webcam_implementation_backup_*/
+docs/evidence/webcam_publisher_backup_*/
+docs/evidence/repository_audit_backup_*/
+
+
+# Simulation artifacts
+*.ulg
+*.bag
+*.mcap

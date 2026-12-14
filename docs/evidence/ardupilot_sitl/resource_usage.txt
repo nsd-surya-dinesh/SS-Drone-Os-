@@ -1,0 +1,7 @@
+vehicles: 1  base_port: 5760
+cores: 12
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       351Mi       6.3Gi       4.0Mi       983Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+    PID %CPU %MEM   RSS     ELAPSED COMMAND
+    400  9.3  0.1  9420       02:41 arducopter

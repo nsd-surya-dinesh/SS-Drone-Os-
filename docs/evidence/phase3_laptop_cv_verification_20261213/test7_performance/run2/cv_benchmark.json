@@ -1,0 +1,21 @@
+{
+  "host": "laptop (Windows)",
+  "source": "RECORDED_VIDEO (synthetic test video; not disaster imagery)",
+  "frames_processed": 60,
+  "camera_fps_configured": 30.0,
+  "inference_fps_measured": 9.338,
+  "wall_time_s": 6.425,
+  "p50_latency_ms": 3.027,
+  "p95_latency_ms": 4.431,
+  "video_delay_mean_ms": 0.127,
+  "video_delay_max_ms": 1.015,
+  "dropped_frames": 120,
+  "dropped_frame_pct": 66.67,
+  "cpu_pct_start": 0.0,
+  "cpu_pct_end": 7.5,
+  "ram_mb_start": 39.68,
+  "ram_mb_end": 58.2,
+  "temperature_c": null,
+  "pi_metrics": null,
+  "pi_status": "NOT_TESTED (no Pi reachable)"
+}

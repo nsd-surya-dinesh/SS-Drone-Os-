@@ -1,0 +1,480 @@
+{
+  "backend": "px4",
+  "dt_s": 0.1,
+  "vehicle_info": {
+    "connected": true,
+    "system_id": 1,
+    "component_id": 0,
+    "mav_type": "MAV_TYPE_QUADROTOR",
+    "autopilot": "MAV_AUTOPILOT_PX4",
+    "firmware": "MAV_AUTOPILOT_PX4 1.14.3 [MAV_TYPE_QUADROTOR]",
+    "git_hash": "000000efcdb4ac1d",
+    "mode": "LOITER",
+    "armed": false,
+    "landed_state": 1,
+    "gps_valid": true,
+    "satellites": 10,
+    "battery_pct": 100.0,
+    "source_timestamp_s": 1796996251.9687793,
+    "last_status_text": "",
+    "message_counts": {
+      "ALTITUDE": 101,
+      "ATTITUDE": 51,
+      "ATTITUDE_QUATERNION": 502,
+      "ATTITUDE_TARGET": 101,
+      "AUTOPILOT_VERSION": 1,
+      "BATTERY_STATUS": 20,
+      "COMMAND_ACK": 8,
+      "ESTIMATOR_STATUS": 11,
+      "EXTENDED_SYS_STATE": 21,
+      "GLOBAL_POSITION_INT": 51,
+      "GPS_RAW_INT": 50,
+      "HEARTBEAT": 10,
+      "HIGHRES_IMU": 502,
+      "HOME_POSITION": 6,
+      "LOCAL_POSITION_NED": 301,
+      "ODOMETRY": 301,
+      "OPEN_DRONE_ID_LOCATION": 11,
+      "OPEN_DRONE_ID_SYSTEM": 10,
+      "PING": 11,
+      "POSITION_TARGET_LOCAL_NED": 101,
+      "SCALED_PRESSURE": 11,
+      "SERVO_OUTPUT_RAW": 101,
+      "SYSTEM_TIME": 11,
+      "SYS_STATUS": 51,
+      "TIMESYNC": 101,
+      "UNKNOWN_290": 101,
+      "UNKNOWN_291": 101,
+      "UNKNOWN_380": 10,
+      "UNKNOWN_411": 3,
+      "UNKNOWN_8": 11,
+      "UTM_GLOBAL_POSITION": 10,
+      "VFR_HUD": 41,
+      "VIBRATION": 5
+    },
+    "command_acks": {
+      "511": 0,
+      "512": 0
+    },
+    "home_enu": {
+      "e": -3.809380762220815e-12,
+      "n": -0.011118711307717598,
+      "u": 0.012000001191025032
+    },
+    "recent_status_texts": [],
+    "reconnects": 0,
+    "offboard_setpoints": 0,
+    "mode_transitions": [
+      {
+        "t_s": 1.1,
+        "state": "LOITER:False",
+        "custom_mode": 50593792
+      }
+    ],
+    "ack_records": [
+      {
+        "t_s": 0.2,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 512,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 512,
+        "result": 0,
+        "progress": 0
+      }
+    ],
+    "offboard_losses": 0,
+    "last_setpoint_s": -Infinity
+  },
+  "telemetry": {
+    "position_enu": {
+      "e": 0.007549550863752735,
+      "n": 0.022237423097696975,
+      "u": 9.309989133787777e-10
+    },
+    "geodetic": {
+      "lat": 47.3977421,
+      "lon": 8.545594,
+      "alt_msl": 488.0
+    },
+    "roundtrip_error_m": 0.0,
+    "battery_pct": 100.0,
+    "gps_valid": true,
+    "satellites": 10,
+    "mode": "LOITER",
+    "armed": false,
+    "system_id": 1,
+    "heartbeats": 10,
+    "reconnects": 0
+  },
+  "offboard": {
+    "setpoints_accepted": 240,
+    "offboard_setpoints": 240,
+    "mode": "LOITER",
+    "max_altitude_m": 0.01,
+    "command_acks": {
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    }
+  },
+  "cases": {
+    "unauthorized_arm": {
+      "approved": false,
+      "reasons": [
+        "authorization: scope mission_autonomy not allowed for arm"
+      ]
+    },
+    "expired": {
+      "approved": false,
+      "reasons": [
+        "not_expired: command expired at 9.0s (now 10.0s)"
+      ]
+    },
+    "nan": {
+      "approved": false,
+      "reasons": [
+        "finite: target or speed is NaN/Inf",
+        "armed_state: UAV is not armed",
+        "geofence: target {'e': nan, 'n': 0, 'u': 20} outside 500 m geofence",
+        "battery_reserve: remaining 320.0 Wh - return nan Wh < reserve 80.0 Wh"
+      ]
+    },
+    "geofence": {
+      "approved": false,
+      "reasons": [
+        "armed_state: UAV is not armed",
+        "geofence: target {'e': 600.0, 'n': 0, 'u': 20} outside 500 m geofence"
+      ]
+    },
+    "operator_arm": {
+      "approved": true,
+      "reasons": [],
+      "ack": {
+        "accepted": true,
+        "reason": "arm command transmitted"
+      }
+    },
+    "rtl": {
+      "approved": true,
+      "reasons": [],
+      "ack": {
+        "accepted": true,
+        "reason": "mode RTL requested"
+      }
+    }
+  },
+  "final_vehicle_info": {
+    "connected": true,
+    "system_id": 1,
+    "component_id": 0,
+    "mav_type": "MAV_TYPE_QUADROTOR",
+    "autopilot": "MAV_AUTOPILOT_PX4",
+    "firmware": "MAV_AUTOPILOT_PX4 1.14.3 [MAV_TYPE_QUADROTOR]",
+    "git_hash": "000000efcdb4ac1d",
+    "mode": "LOITER",
+    "armed": true,
+    "landed_state": 2,
+    "gps_valid": true,
+    "satellites": 10,
+    "battery_pct": 58.0,
+    "source_timestamp_s": 1796996293.8975008,
+    "last_status_text": "",
+    "message_counts": {
+      "ALTITUDE": 520,
+      "ATTITUDE": 260,
+      "ATTITUDE_QUATERNION": 2595,
+      "ATTITUDE_TARGET": 519,
+      "AUTOPILOT_VERSION": 1,
+      "BATTERY_STATUS": 104,
+      "COMMAND_ACK": 379,
+      "ESTIMATOR_STATUS": 52,
+      "EXTENDED_SYS_STATE": 104,
+      "GLOBAL_POSITION_INT": 260,
+      "GPS_RAW_INT": 259,
+      "HEARTBEAT": 51,
+      "HIGHRES_IMU": 2596,
+      "HOME_POSITION": 27,
+      "LOCAL_POSITION_NED": 1557,
+      "ODOMETRY": 1557,
+      "OPEN_DRONE_ID_LOCATION": 52,
+      "OPEN_DRONE_ID_SYSTEM": 52,
+      "PING": 52,
+      "POSITION_TARGET_GLOBAL_INT": 156,
+      "POSITION_TARGET_LOCAL_NED": 519,
+      "SCALED_PRESSURE": 52,
+      "SERVO_OUTPUT_RAW": 520,
+      "SYSTEM_TIME": 52,
+      "SYS_STATUS": 260,
+      "TIMESYNC": 520,
+      "UNKNOWN_290": 520,
+      "UNKNOWN_291": 520,
+      "UNKNOWN_380": 51,
+      "UNKNOWN_410": 16,
+      "UNKNOWN_411": 17,
+      "UNKNOWN_8": 52,
+      "UTM_GLOBAL_POSITION": 52,
+      "VFR_HUD": 208,
+      "VIBRATION": 26
+    },
+    "command_acks": {
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "home_enu": {
+      "e": 5.96862736101586e-11,
+      "n": 1.4235336867618464e-11,
+      "u": 0.008000000395582471
+    },
+    "recent_status_texts": [],
+    "reconnects": 0,
+    "offboard_setpoints": 240,
+    "mode_transitions": [
+      {
+        "t_s": 1.1,
+        "state": "LOITER:False",
+        "custom_mode": 50593792
+      },
+      {
+        "t_s": 11.0,
+        "state": "LOITER:True",
+        "custom_mode": 50593792
+      }
+    ],
+    "ack_records": [
+      {
+        "t_s": 47.1,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 47.2,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 47.3,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 47.4,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 47.5,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 47.6,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 47.7,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 47.8,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 47.9,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 48.0,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 48.1,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 48.2,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 48.3,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 48.4,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 48.5,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 48.6,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 48.7,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 48.8,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 48.9,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 49.0,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 49.1,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 49.2,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 49.3,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 49.4,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 49.5,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 49.6,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 49.7,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 49.8,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 49.9,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 50.0,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      }
+    ],
+    "offboard_losses": 0,
+    "last_setpoint_s": -Infinity
+  },
+  "audit_records_before_close": 1028,
+  "audit": {
+    "ok": true,
+    "errors": []
+  },
+  "failures": [
+    "vehicle did not climb (max altitude 0.01 m)",
+    "PX4 did not enter RTL"
+  ],
+  "result": "FAIL"
+}

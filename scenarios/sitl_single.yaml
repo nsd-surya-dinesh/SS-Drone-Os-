@@ -1,0 +1,25 @@
+# Single ArduPilot Copter SITL connection (telemetry / safe-command validation).
+# Arming stays disabled here: this profile is for live MAVLink integration only.
+
+backend:
+  type: ardupilot
+  dt_s: 1.0
+  mavlink:
+    connection: tcp:127.0.0.1:5760
+    sitl: true
+    allow_arming: false
+    heartbeat_timeout_s: 5.0
+
+fleet:
+  uavs:
+    - id: sitl-01
+      role: scout
+      max_speed_mps: 20
+      cruise_speed_mps: 12
+      max_altitude_m: 120
+      capacity_wh: 320
+      hover_power_w: 340
+      cruise_power_w: 470
+      reserve_fraction: 0.28
+      comms_range_m: 1500
+      charger: false

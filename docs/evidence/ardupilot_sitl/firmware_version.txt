@@ -1,0 +1,4 @@
+commit 92585c34f0edc5ec3b5a7d4fb238478b0ade4a07
+subject autotest: add Plane FBWB min alt fence margin test
+date 2026-12-09 19:43:41 +1100
+-rwxrwxr-x 1 ardupilot ardupilot 6199712 Dec  9 15:01 build/sitl/bin/arducopter

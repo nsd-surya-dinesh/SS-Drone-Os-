@@ -1,0 +1,47 @@
+# Single PX4 SITL vehicle (jMAVSim). Origin matches PX4's SITL home so the
+# local ENU frame is centred on the vehicle.
+# Arming is enabled only for this supervised virtual test.
+
+backend:
+  type: px4
+  dt_s: 0.1
+  mavlink:
+    connection: udpin:127.0.0.1:14540
+    sitl: true
+    allow_arming: true
+    heartbeat_timeout_s: 5.0
+
+fleet:
+  base: { lat: 47.3977419, lon: 8.5455939, alt_msl: 488.0 }
+  uavs:
+    - id: px4-01
+      role: scout
+      max_speed_mps: 15
+      cruise_speed_mps: 8
+      max_climb_mps: 3
+      max_altitude_m: 120
+      capacity_wh: 320
+      hover_power_w: 340
+      cruise_power_w: 470
+      reserve_fraction: 0.20
+      comms_range_m: 1000
+      charger: false
+
+mission:
+  id: px4-live
+  name: PX4 live validation
+  origin: { lat: 47.3977419, lon: 8.5455939, alt_msl: 488.0 }
+  base:   { lat: 47.3977419, lon: 8.5455939, alt_msl: 488.0 }
+  geofence_radius_m: 500
+  max_altitude_m: 80
+  min_separation_m: 12
+  battery_reserve_fraction: 0.20
+  duration_s: 300
+  autonomous_arming: false
+  charger_at_base: false
+  pois:
+    - id: px4-waypoint
+      name: Bounded navigation target
+      location: { lat: 47.3980419, lon: 8.5459939, alt_msl: 488.0 }
+      priority: 5
+      radius_m: 15

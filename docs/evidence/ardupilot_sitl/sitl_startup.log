@@ -1,0 +1,28 @@
+Setting SIM_SPEEDUP=1.000000
+Setting MAV_SYSID=1
+Suggested EK3_DRAG_BCOEF_* = 17.209, EK3_DRAG_MCOEF = 0.209
+Home: 37.774900 -122.419400 alt=15.000000m hdg=0.000000
+Starting sketch 'ArduCopter'
+Starting SITL input
+Using Irlock at port : 9005
+Using \clock topic for DDS timing: disabled
+bind port 5760 for SERIAL0
+SERIAL0 on TCP port 5760
+Loaded defaults from @ROMFS/default_params/copter.parm,/opt/ardupilot/Tools/autotest/default_params/copter.parm
+Smoothing reset at 0.001
+bind port 5762 for SERIAL1
+SERIAL1 on TCP port 5762
+bind port 5763 for SERIAL2
+SERIAL2 on TCP port 5763
+Loaded defaults from @ROMFS/default_params/copter.parm,/opt/ardupilot/Tools/autotest/default_params/copter.parm
+Loaded defaults from @ROMFS/default_params/copter.parm,/opt/ardupilot/Tools/autotest/default_params/copter.parm
+Loaded defaults from @ROMFS/default_params/copter.parm,/opt/ardupilot/Tools/autotest/default_params/copter.parm
+validate_structures:546: Validating structures
+Waiting for internal clock bits to be set (current=0x00)
+Loaded defaults from @ROMFS/default_params/copter.parm,/opt/ardupilot/Tools/autotest/default_params/copter.parm
+Loaded defaults from @ROMFS/default_params/copter.parm,/opt/ardupilot/Tools/autotest/default_params/copter.parm
+Loaded defaults from @ROMFS/default_params/copter.parm,/opt/ardupilot/Tools/autotest/default_params/copter.parm
+Loaded defaults from @ROMFS/default_params/copter.parm,/opt/ardupilot/Tools/autotest/default_params/copter.parm
+New connection on SERIAL0
+Closed connection on SERIAL0
+Exitting

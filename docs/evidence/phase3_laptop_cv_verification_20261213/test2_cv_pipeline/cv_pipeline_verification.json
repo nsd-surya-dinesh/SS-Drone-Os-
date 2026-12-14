@@ -1,0 +1,231 @@
+{
+  "synthetic_source": {
+    "class": "SyntheticSource",
+    "source_type": "SIMULATED",
+    "ok": true,
+    "detail": "synthetic colour targets; not real imagery"
+  },
+  "recorded_source": {
+    "class": "VideoFileSource",
+    "source_type": "RECORDED_VIDEO",
+    "ok": true,
+    "detail": "recorded video: synthetic_test.mp4",
+    "video": "runs\\cv\\synthetic_test.mp4"
+  },
+  "physical_source": {
+    "constructed": false,
+    "error_type": "RuntimeError",
+    "error": "Picamera2 is not installed; use video_file fallback on this host"
+  },
+  "preprocessing": {
+    "valid_frame_shape": [
+      240,
+      320,
+      3
+    ],
+    "target": [
+      320,
+      240
+    ],
+    "invalid_frame_rejected": true,
+    "invalid_frame_error": "invalid frame: empty, non-image or non-finite"
+  },
+  "detector": {
+    "adapter": "synthetic-shape",
+    "model_version": "synthetic-shape-v0",
+    "input_size": 320,
+    "confidence_threshold": 0.5,
+    "detections": [
+      {
+        "class_name": "person",
+        "confidence": 0.92,
+        "bbox": [
+          0.0,
+          96.0,
+          29.0,
+          145.0
+        ],
+        "attributes": {
+          "adapter": "synthetic-shape",
+          "synthetic": true
+        }
+      },
+      {
+        "class_name": "visible_fire",
+        "confidence": 0.78,
+        "bbox": [
+          10.0,
+          10.0,
+          39.0,
+          39.0
+        ],
+        "attributes": {
+          "adapter": "synthetic-shape",
+          "synthetic": true
+        }
+      }
+    ],
+    "sample_frame_read": true
+  },
+  "onnx_adapter": {
+    "available": false,
+    "reason": "ONNX model not supplied (detector.model_path); model registry entry required"
+  },
+  "tracker": {
+    "first_track_id": 1,
+    "second_track_id": 1,
+    "hits": 2,
+    "stable_id": true
+  },
+  "simulated_run": {
+    "kind": "simulated",
+    "configured_provenance": "synthetic",
+    "configured_source_type": "SIMULATED",
+    "source_detail": "synthetic colour targets; not real imagery",
+    "camera_ok": true,
+    "inference_ok": true,
+    "frames_processed": 12,
+    "frames_captured": 36,
+    "frames_dropped": 24,
+    "health_source_type": "SIMULATED",
+    "overlay_shapes": [
+      [
+        240,
+        320,
+        3
+      ]
+    ],
+    "event_source_types": [
+      "SIMULATED"
+    ],
+    "all_event_locations_null": true,
+    "events": [
+      {
+        "event_id": "vis-sitl-01-000001",
+        "vehicle_id": "sitl-01",
+        "camera_id": "pi-cam-0",
+        "event_type": "VISIBLE_FIRE_INDICATED",
+        "class_name": "visible_fire",
+        "confidence": 0.78,
+        "bounding_box": {
+          "x1": 10.0,
+          "y1": 10.0,
+          "x2": 39.0,
+          "y2": 39.0
+        },
+        "track_id": 2,
+        "capture_timestamp": 5.0,
+        "processing_timestamp": 1797142286.4596548,
+        "frame_reference": 6,
+        "source_type": "SIMULATED",
+        "location": null,
+        "model_version": "synthetic-shape-v0",
+        "validation_status": "MODEL_NOT_VALIDATED",
+        "operator_review_status": "PENDING",
+        "operator_note": "",
+        "details": {
+          "persistence_frames": 2,
+          "class_id": "visible_fire"
+        }
+      }
+    ],
+    "health": {
+      "source_type": "SIMULATED",
+      "camera_ok": true,
+      "inference_ok": true,
+      "frames_captured": 36,
+      "frames_processed": 12,
+      "frames_dropped": 24,
+      "events_emitted": 1,
+      "last_frame_sequence": 36,
+      "last_capture_timestamp": 5.0,
+      "inference_fps": 31.157,
+      "p50_latency_ms": 1.692,
+      "p95_latency_ms": 1.915,
+      "cpu_pct": null,
+      "ram_mb": null,
+      "temperature_c": null,
+      "model_version": "synthetic-shape-v0",
+      "detail": "synthetic colour targets; not real imagery"
+    }
+  },
+  "recorded_run": {
+    "kind": "recorded_video",
+    "configured_provenance": "video_file",
+    "configured_source_type": "RECORDED_VIDEO",
+    "source_detail": "recorded video: synthetic_test.mp4",
+    "camera_ok": true,
+    "inference_ok": true,
+    "frames_processed": 12,
+    "frames_captured": 36,
+    "frames_dropped": 24,
+    "health_source_type": "RECORDED_VIDEO",
+    "overlay_shapes": [
+      [
+        240,
+        320,
+        3
+      ]
+    ],
+    "event_source_types": [
+      "RECORDED_VIDEO"
+    ],
+    "all_event_locations_null": true,
+    "events": [
+      {
+        "event_id": "vis-sitl-01-000001",
+        "vehicle_id": "sitl-01",
+        "camera_id": "pi-cam-0",
+        "event_type": "VISIBLE_FIRE_INDICATED",
+        "class_name": "visible_fire",
+        "confidence": 0.78,
+        "bounding_box": {
+          "x1": 10.0,
+          "y1": 10.0,
+          "x2": 39.0,
+          "y2": 39.0
+        },
+        "track_id": 2,
+        "capture_timestamp": 5.0,
+        "processing_timestamp": 1797142286.820712,
+        "frame_reference": 6,
+        "source_type": "RECORDED_VIDEO",
+        "location": null,
+        "model_version": "synthetic-shape-v0",
+        "validation_status": "MODEL_NOT_VALIDATED",
+        "operator_review_status": "PENDING",
+        "operator_note": "",
+        "details": {
+          "persistence_frames": 2,
+          "class_id": "visible_fire"
+        }
+      }
+    ],
+    "health": {
+      "source_type": "RECORDED_VIDEO",
+      "camera_ok": true,
+      "inference_ok": true,
+      "frames_captured": 36,
+      "frames_processed": 12,
+      "frames_dropped": 24,
+      "events_emitted": 1,
+      "last_frame_sequence": 36,
+      "last_capture_timestamp": 5.0,
+      "inference_fps": 34.198,
+      "p50_latency_ms": 1.495,
+      "p95_latency_ms": 1.717,
+      "cpu_pct": null,
+      "ram_mb": null,
+      "temperature_c": null,
+      "model_version": "synthetic-shape-v0",
+      "detail": "recorded video: synthetic_test.mp4"
+    }
+  },
+  "provenance_isolation": {
+    "simulated_only_SIMULATED": true,
+    "recorded_only_RECORDED_VIDEO": true,
+    "no_PHYSICAL_CAMERA_in_either": true,
+    "health_matches_events_simulated": true,
+    "health_matches_events_recorded": true
+  }
+}

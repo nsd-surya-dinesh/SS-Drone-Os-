@@ -1,0 +1,35 @@
+# Four independent ArduPilot Copter SITL vehicles (one MAVLink TCP link each).
+# Arming stays disabled: this profile validates multi-vehicle identity and routing.
+
+backend:
+  type: ardupilot
+  dt_s: 1.0
+  mavlink:
+    connection: tcp:127.0.0.1:5760
+    connections:
+      sitl-01: tcp:127.0.0.1:5760
+      sitl-02: tcp:127.0.0.1:5770
+      sitl-03: tcp:127.0.0.1:5780
+      sitl-04: tcp:127.0.0.1:5790
+    sitl: true
+    allow_arming: false
+    heartbeat_timeout_s: 5.0
+
+fleet:
+  uavs:
+    - id: sitl-01
+      role: scout
+      capacity_wh: 320
+      charger: false
+    - id: sitl-02
+      role: scout
+      capacity_wh: 320
+      charger: false
+    - id: sitl-03
+      role: relay
+      capacity_wh: 380
+      charger: false
+    - id: sitl-04
+      role: relay
+      capacity_wh: 380
+      charger: false

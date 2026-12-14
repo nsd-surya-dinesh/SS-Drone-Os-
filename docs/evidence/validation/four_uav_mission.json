@@ -1,0 +1,122 @@
+{
+  "run_id": "four-uav-1796893403",
+  "kind": "pure software simulation (not SITL, not hardware)",
+  "at": "2026-12-10T14:33:23+0530",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "cpu_count": 12,
+  "ram_gb": 7.61,
+  "uavs": [
+    "relay-01",
+    "scout-01",
+    "scout-02",
+    "scout-03"
+  ],
+  "result": "PASS",
+  "checks": {
+    "four_uavs": true,
+    "mission_completed": true,
+    "coverage_100": true,
+    "urgent_poi_observed": true,
+    "urgent_preemption": true,
+    "critical_battery_exercised": true,
+    "pdr_measured": true,
+    "latency_measured": true,
+    "min_separation_ok": true,
+    "battery_consumed": true,
+    "link_outage_exercised": true,
+    "store_and_forward_used": true,
+    "vehicle_specific_commands": true,
+    "no_geofence_breach": true,
+    "audit_ok": true
+  },
+  "mission": {
+    "mission_id": "disaster-response-alpha",
+    "status": "completed",
+    "started_at_s": 0.0,
+    "finished_at_s": 325.0,
+    "pois_total": 9,
+    "pois_observed": 9,
+    "coverage_pct": 100.0,
+    "completion_pct": 100.0,
+    "observations": 9,
+    "assignments": {},
+    "preemptions": 1,
+    "camera_detections": 0,
+    "abort_reason": ""
+  },
+  "metrics": {
+    "time_s": 438.0,
+    "coverage_pct": 100.0,
+    "mission_completion_pct": 100.0,
+    "packet_delivery_ratio": 0.98,
+    "e2e_latency_mean_s": 1.1559813628421658,
+    "e2e_latency_p95_s": 2.02,
+    "min_uav_separation_m": 21.21,
+    "current_min_separation_m": null,
+    "battery_consumed_wh": 398.718,
+    "relay_recovery_time_s": null,
+    "observations": 9,
+    "fault_events": 3,
+    "commands_sent": 488,
+    "commands_rejected": 31,
+    "commands_deferred": 0,
+    "packets_sent": 1752,
+    "packets_delivered": 1717,
+    "packets_queued": 0,
+    "active_uavs": 4,
+    "airborne_uavs": 0,
+    "samples": 438,
+    "min_uav_separation_over_mission_m": 21.21
+  },
+  "mesh": {
+    "nodes": 5,
+    "healthy_nodes": 5,
+    "queued_packets": 0,
+    "unique_sent": 1752,
+    "delivered": 1717,
+    "pdr": 0.9800228310502284,
+    "duplicate_deliveries": 0,
+    "ttl_drops": 35,
+    "no_route_drops": 0,
+    "latency": {
+      "count": 1717.0,
+      "mean_s": 1.1559813628421658,
+      "p95_s": 2.02,
+      "max_s": 60.02
+    }
+  },
+  "relays": {
+    "handoff": null,
+    "recovery_times_s": [],
+    "mean_recovery_s": null
+  },
+  "fault_kinds": [
+    "comm_lost",
+    "critical_battery",
+    "heartbeat_lost"
+  ],
+  "recovery_commands": {
+    "arm": 4,
+    "hold": 77,
+    "rtl": 5
+  },
+  "max_queued_packets": 62,
+  "min_separation_m": 21.213,
+  "geofence_alerts": 0,
+  "setpoint_uavs": [
+    "relay-01",
+    "scout-01",
+    "scout-02",
+    "scout-03"
+  ],
+  "audit": {
+    "records": 1291,
+    "ok": true,
+    "errors": []
+  },
+  "resources": {
+    "wall_time_s": 1.57,
+    "cpu_time_s": 0.676,
+    "peak_rss_mb": 42.09
+  }
+}

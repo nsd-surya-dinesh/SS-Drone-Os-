@@ -1,0 +1,2 @@
+no px4 processes remain
+no jmavsim processes remain

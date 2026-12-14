@@ -1,0 +1,5 @@
+shutdown check at 2026-12-13T15:59:18.2788475+05:30
+publisher smoke process exited with code 0
+webcam capture object released by CVPublisher.run finally block (unit-tested)
+no publisher process remains: none owned by this run
+GCS server process was NOT terminated or restarted by this work

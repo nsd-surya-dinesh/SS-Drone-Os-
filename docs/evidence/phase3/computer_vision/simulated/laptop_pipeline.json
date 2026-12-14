@@ -1,0 +1,76 @@
+{
+  "kind": "laptop CV pipeline; source type is explicitly marked",
+  "source_type": "SIMULATED",
+  "model_version": "synthetic-shape-v0",
+  "model_validation": "MODEL_NOT_VALIDATED (synthetic colour targets only)",
+  "processed_frames": 40,
+  "events": [
+    {
+      "event_id": "vis-scout-01-000001",
+      "vehicle_id": "scout-01",
+      "camera_id": "pi-cam-0",
+      "event_type": "VISIBLE_FIRE_INDICATED",
+      "class_name": "visible_fire",
+      "confidence": 0.78,
+      "bounding_box": {
+        "x1": 10.0,
+        "y1": 10.0,
+        "x2": 39.0,
+        "y2": 39.0
+      },
+      "track_id": 2,
+      "capture_timestamp": 5.0,
+      "processing_timestamp": 1797057533.9417572,
+      "frame_reference": 6,
+      "source_type": "SIMULATED",
+      "location": {
+        "lat": 37.77489999987701,
+        "lon": -122.41957025985371,
+        "alt_msl": 27.000017615035176,
+        "accuracy_note": "telemetry-coupled; not a ground projection"
+      },
+      "model_version": "synthetic-shape-v0",
+      "validation_status": "MODEL_NOT_VALIDATED",
+      "operator_review_status": "CONFIRMED",
+      "operator_note": "automated pipeline validation",
+      "details": {
+        "persistence_frames": 2,
+        "class_id": "visible_fire"
+      }
+    }
+  ],
+  "mission_decisions": [
+    {
+      "event_id": "vis-scout-01-000001",
+      "action": "rejected",
+      "reason": "simulated source cannot propose mission action",
+      "poi_id": null
+    }
+  ],
+  "health": {
+    "source_type": "SIMULATED",
+    "camera_ok": true,
+    "inference_ok": true,
+    "frames_captured": 120,
+    "frames_processed": 40,
+    "frames_dropped": 80,
+    "events_emitted": 1,
+    "last_frame_sequence": 120,
+    "last_capture_timestamp": 5.0,
+    "inference_fps": 3.231,
+    "p50_latency_ms": 2.901,
+    "p95_latency_ms": 3.812,
+    "cpu_pct": null,
+    "ram_mb": null,
+    "temperature_c": null,
+    "model_version": "synthetic-shape-v0",
+    "detail": "synthetic colour targets; not real imagery"
+  },
+  "wall_time_s": 12.38,
+  "audit": {
+    "records": 35,
+    "ok": true,
+    "errors": []
+  },
+  "result": "PASS"
+}

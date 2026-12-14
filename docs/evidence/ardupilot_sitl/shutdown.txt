@@ -1,0 +1,2 @@
+=== shutdown 2026-12-09T19:09:12+05:30 ===
+no arducopter processes remain

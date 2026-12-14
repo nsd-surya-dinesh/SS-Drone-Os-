@@ -1,0 +1,46 @@
+# Bounded, isolated ArduPilot SITL flight test.
+# No real vehicle, no hardware serial link; small geofence, short duration.
+# Arming requires the explicit operator flag (--arm-at) and allow_arming=true.
+
+backend:
+  type: ardupilot
+  dt_s: 1.0
+  mavlink:
+    connection: tcp:127.0.0.1:5760
+    sitl: true
+    allow_arming: true
+    heartbeat_timeout_s: 5.0
+
+fleet:
+  uavs:
+    - id: sitl-01
+      role: scout
+      max_speed_mps: 15
+      cruise_speed_mps: 10
+      max_climb_mps: 3
+      max_altitude_m: 60
+      capacity_wh: 320
+      hover_power_w: 340
+      cruise_power_w: 470
+      reserve_fraction: 0.20
+      comms_range_m: 1000
+      charger: false
+
+mission:
+  id: sitl-flight-alpha
+  name: Bounded SITL flight
+  origin: { lat: 37.7749, lon: -122.4194, alt_msl: 15.0 }
+  base:   { lat: 37.7749, lon: -122.4194, alt_msl: 15.0 }
+  geofence_radius_m: 400
+  max_altitude_m: 60
+  min_separation_m: 12
+  battery_reserve_fraction: 0.20
+  duration_s: 180
+  autonomous_arming: false
+  charger_at_base: false
+  pois:
+    - id: poi-sitl-01
+      name: SITL waypoint
+      location: { lat: 37.7749, lon: -122.4177, alt_msl: 15 }
+      priority: 5
+      radius_m: 20

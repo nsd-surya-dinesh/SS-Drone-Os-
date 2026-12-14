@@ -1,0 +1,671 @@
+{
+  "backend": "ardupilot",
+  "telemetry_samples": [
+    {
+      "t_s": 1,
+      "position_enu": {
+        "e": 15.0,
+        "n": 0.0,
+        "u": 0.0
+      },
+      "battery_pct": 100.0,
+      "mode": "standby",
+      "armed": false,
+      "link_quality": 0.999
+    },
+    {
+      "t_s": 2,
+      "position_enu": {
+        "e": 15.0,
+        "n": 0.0,
+        "u": 0.0
+      },
+      "battery_pct": 100.0,
+      "mode": "standby",
+      "armed": false,
+      "link_quality": 0.999
+    },
+    {
+      "t_s": 3,
+      "position_enu": {
+        "e": 15.0,
+        "n": 0.0,
+        "u": 0.0
+      },
+      "battery_pct": 100.0,
+      "mode": "standby",
+      "armed": false,
+      "link_quality": 0.999
+    },
+    {
+      "t_s": 4,
+      "position_enu": {
+        "e": 15.0,
+        "n": 0.0,
+        "u": 0.0
+      },
+      "battery_pct": 100.0,
+      "mode": "standby",
+      "armed": false,
+      "link_quality": 0.999
+    },
+    {
+      "t_s": 5,
+      "position_enu": {
+        "e": 15.0,
+        "n": 0.0,
+        "u": 0.0
+      },
+      "battery_pct": 100.0,
+      "mode": "standby",
+      "armed": false,
+      "link_quality": 0.999
+    },
+    {
+      "t_s": 6,
+      "position_enu": {
+        "e": 15.0,
+        "n": 0.0,
+        "u": 0.0
+      },
+      "battery_pct": 100.0,
+      "mode": "standby",
+      "armed": false,
+      "link_quality": 0.999
+    },
+    {
+      "t_s": 7,
+      "position_enu": {
+        "e": 15.0,
+        "n": 0.0,
+        "u": 0.0
+      },
+      "battery_pct": 100.0,
+      "mode": "standby",
+      "armed": false,
+      "link_quality": 0.999
+    },
+    {
+      "t_s": 8,
+      "position_enu": {
+        "e": 15.0,
+        "n": 0.0,
+        "u": 0.0
+      },
+      "battery_pct": 100.0,
+      "mode": "standby",
+      "armed": false,
+      "link_quality": 0.999
+    },
+    {
+      "t_s": 9,
+      "position_enu": {
+        "e": 15.0,
+        "n": 0.0,
+        "u": 0.0
+      },
+      "battery_pct": 100.0,
+      "mode": "standby",
+      "armed": false,
+      "link_quality": 0.999
+    },
+    {
+      "t_s": 10,
+      "position_enu": {
+        "e": 2.995016873397205e-10,
+        "n": -0.011099249046003075,
+        "u": 0.10000000075727598
+      },
+      "battery_pct": 100.0,
+      "mode": "standby",
+      "armed": false,
+      "link_quality": 0.999
+    },
+    {
+      "t_s": 11,
+      "position_enu": {
+        "e": 2.995016873397205e-10,
+        "n": -0.011099249046003075,
+        "u": 0.10000000075727598
+      },
+      "battery_pct": 100.0,
+      "mode": "standby",
+      "armed": false,
+      "link_quality": 0.999
+    },
+    {
+      "t_s": 12,
+      "position_enu": {
+        "e": 2.995016873397205e-10,
+        "n": -0.011099249046003075,
+        "u": 0.10000000075727598
+      },
+      "battery_pct": 100.0,
+      "mode": "standby",
+      "armed": false,
+      "link_quality": 0.999
+    },
+    {
+      "t_s": 13,
+      "position_enu": {
+        "e": 2.995016873397205e-10,
+        "n": -0.011099249046003075,
+        "u": 0.10000000075727598
+      },
+      "battery_pct": 100.0,
+      "mode": "standby",
+      "armed": false,
+      "link_quality": 0.999
+    },
+    {
+      "t_s": 14,
+      "position_enu": {
+        "e": 2.995016873397205e-10,
+        "n": -0.011099249046003075,
+        "u": 0.10000000075727598
+      },
+      "battery_pct": 100.0,
+      "mode": "standby",
+      "armed": false,
+      "link_quality": 0.999
+    },
+    {
+      "t_s": 15,
+      "position_enu": {
+        "e": 2.995016873397205e-10,
+        "n": -0.011099249046003075,
+        "u": 0.10000000075727598
+      },
+      "battery_pct": 100.0,
+      "mode": "standby",
+      "armed": false,
+      "link_quality": 0.999
+    }
+  ],
+  "telemetry": {
+    "position_enu": {
+      "e": 2.995016873397205e-10,
+      "n": -0.011099249046003075,
+      "u": 0.10000000075727598
+    },
+    "geodetic": {
+      "lat": 37.7748999,
+      "lon": -122.41939999999998,
+      "alt_msl": 15.099999999627471
+    },
+    "roundtrip_error_m": 0.0,
+    "ned": {
+      "n": -0.011099249046003075,
+      "e": 2.995016873397205e-10,
+      "d": -0.10000000075727598
+    },
+    "ned_roundtrip_error_m": 0.0,
+    "altitude_enu_m": 0.10000000075727598,
+    "battery_pct": 100.0,
+    "armed": false,
+    "mode": "standby",
+    "last_telemetry_s": 15.0,
+    "last_heartbeat_s": 15.0
+  },
+  "vehicle_info": {
+    "connected": true,
+    "system_id": 1,
+    "component_id": 0,
+    "mav_type": "MAV_TYPE_QUADROTOR",
+    "autopilot": "MAV_AUTOPILOT_ARDUPILOTMEGA",
+    "firmware": "MAV_AUTOPILOT_ARDUPILOTMEGA 4.8.0 [MAV_TYPE_QUADROTOR]",
+    "git_hash": "3932353835633334",
+    "mode": "STABILIZE",
+    "armed": false,
+    "landed_state": 1,
+    "gps_valid": true,
+    "satellites": 10,
+    "battery_pct": 100.0,
+    "source_timestamp_s": 1797004626.7491858,
+    "last_status_text": "GPS 1: detected u-blox",
+    "message_counts": {
+      "AHRS": 52,
+      "AHRS2": 52,
+      "ATTITUDE": 65,
+      "AUTOPILOT_VERSION": 1,
+      "BAD_DATA": 4,
+      "BATTERY_STATUS": 26,
+      "COMMAND_ACK": 8,
+      "EKF_STATUS_REPORT": 48,
+      "ESC_TELEMETRY_1_TO_4": 38,
+      "EXTENDED_SYS_STATE": 26,
+      "GLOBAL_POSITION_INT": 65,
+      "GPS_RAW_INT": 65,
+      "HEARTBEAT": 16,
+      "MEMINFO": 52,
+      "MISSION_CURRENT": 52,
+      "NAV_CONTROLLER_OUTPUT": 52,
+      "PARAM_VALUE": 21,
+      "POWER_STATUS": 52,
+      "RAW_IMU": 52,
+      "RC_CHANNELS": 52,
+      "SCALED_IMU2": 52,
+      "SCALED_IMU3": 52,
+      "SCALED_PRESSURE": 52,
+      "SCALED_PRESSURE2": 52,
+      "SERVO_OUTPUT_RAW": 52,
+      "SIMSTATE": 52,
+      "STATUSTEXT": 13,
+      "SYSTEM_TIME": 52,
+      "SYS_STATUS": 52,
+      "TERRAIN_REPORT": 52,
+      "TERRAIN_REQUEST": 31,
+      "TIMESYNC": 1,
+      "VFR_HUD": 52,
+      "VIBRATION": 52
+    },
+    "command_acks": {
+      "511": 0,
+      "512": 0
+    },
+    "home_enu": null,
+    "recent_status_texts": [
+      "Barometer 1 calibration complete",
+      "Barometer 2 calibration complete",
+      "ArduPilot Ready",
+      "RC7: SaveWaypoint LOW",
+      "EKF3 IMU0 initialised",
+      "EKF3 IMU1 initialised",
+      "AHRS: EKF3 active",
+      "EKF3 IMU0 tilt alignment complete",
+      "EKF3 IMU1 tilt alignment complete",
+      "EKF3 IMU0 MAG0 initial yaw alignment complete",
+      "EKF3 IMU1 MAG0 initial yaw alignment complete",
+      "GPS 1: probing for u-blox at 230400 baud",
+      "GPS 1: detected u-blox"
+    ],
+    "reconnects": 0,
+    "offboard_setpoints": 0,
+    "mode_transitions": [
+      {
+        "t_s": 1.0,
+        "state": "STABILIZE:False",
+        "custom_mode": 0
+      }
+    ],
+    "ack_records": [
+      {
+        "t_s": 2.0,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 2.0,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 2.0,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 2.0,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 2.0,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 2.0,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 2.0,
+        "command": 512,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 2.0,
+        "command": 512,
+        "result": 0,
+        "progress": 0
+      }
+    ],
+    "offboard_losses": 0,
+    "last_setpoint_s": -Infinity
+  },
+  "message_coverage": {
+    "AHRS": 52,
+    "AHRS2": 52,
+    "ATTITUDE": 65,
+    "AUTOPILOT_VERSION": 1,
+    "BAD_DATA": 4,
+    "BATTERY_STATUS": 26,
+    "COMMAND_ACK": 8,
+    "EKF_STATUS_REPORT": 48,
+    "ESC_TELEMETRY_1_TO_4": 38,
+    "EXTENDED_SYS_STATE": 26,
+    "GLOBAL_POSITION_INT": 65,
+    "GPS_RAW_INT": 65,
+    "HEARTBEAT": 16,
+    "MEMINFO": 52,
+    "MISSION_CURRENT": 52,
+    "NAV_CONTROLLER_OUTPUT": 52,
+    "PARAM_VALUE": 21,
+    "POWER_STATUS": 52,
+    "RAW_IMU": 52,
+    "RC_CHANNELS": 52,
+    "SCALED_IMU2": 52,
+    "SCALED_IMU3": 52,
+    "SCALED_PRESSURE": 52,
+    "SCALED_PRESSURE2": 52,
+    "SERVO_OUTPUT_RAW": 52,
+    "SIMSTATE": 52,
+    "STATUSTEXT": 13,
+    "SYSTEM_TIME": 52,
+    "SYS_STATUS": 52,
+    "TERRAIN_REPORT": 52,
+    "TERRAIN_REQUEST": 31,
+    "TIMESYNC": 1,
+    "VFR_HUD": 52,
+    "VIBRATION": 52
+  },
+  "mode_after_hold": "LOITER",
+  "not_live_testable": {
+    "separation": "requires two airborne vehicles",
+    "battery_reserve": "requires a depleted airborne battery",
+    "note": "both are covered by tests/unit/test_safety.py"
+  },
+  "mesh": {
+    "nodes": 2,
+    "healthy_nodes": 2,
+    "queued_packets": 0,
+    "unique_sent": 18,
+    "delivered": 18,
+    "pdr": 1.0,
+    "duplicate_deliveries": 0,
+    "ttl_drops": 0,
+    "no_route_drops": 0,
+    "latency": {
+      "count": 18.0,
+      "mean_s": 0.020000000000000004,
+      "p95_s": 0.02,
+      "max_s": 0.02
+    }
+  },
+  "faults": {
+    "fault_events": 0,
+    "by_kind": {},
+    "rtb_decisions": 0,
+    "ground_transitions": 0
+  },
+  "setpoint_refresh_s": 1.0,
+  "cases": {
+    "safe_hold_authorized": {
+      "approved": true,
+      "reasons": [],
+      "checks": {
+        "uav_exists": "pass",
+        "authorization": "pass",
+        "not_expired": "pass",
+        "finite": "pass",
+        "telemetry_fresh": "skipped",
+        "armed_state": "pass",
+        "velocity_limit": "skipped",
+        "separation": "skipped",
+        "battery_reserve": "skipped"
+      },
+      "ack": {
+        "accepted": true,
+        "reason": "mode LOITER requested"
+      }
+    },
+    "expired_command": {
+      "approved": false,
+      "reasons": [
+        "not_expired: command expired at 17.0s (now 18.0s)"
+      ],
+      "checks": {
+        "uav_exists": "pass",
+        "authorization": "pass",
+        "not_expired": "fail",
+        "finite": "pass",
+        "telemetry_fresh": "skipped",
+        "armed_state": "pass",
+        "velocity_limit": "skipped",
+        "separation": "skipped",
+        "battery_reserve": "skipped"
+      }
+    },
+    "expired_authorization": {
+      "approved": false,
+      "reasons": [
+        "authorization: scope operator not allowed for hold"
+      ],
+      "checks": {
+        "uav_exists": "pass",
+        "authorization": "fail",
+        "not_expired": "pass",
+        "finite": "pass",
+        "telemetry_fresh": "skipped",
+        "armed_state": "pass",
+        "velocity_limit": "skipped",
+        "separation": "skipped",
+        "battery_reserve": "skipped"
+      }
+    },
+    "unauthorized_mode_change": {
+      "approved": false,
+      "reasons": [
+        "authorization: scope none not allowed for hold"
+      ],
+      "checks": {
+        "uav_exists": "pass",
+        "authorization": "fail",
+        "not_expired": "pass",
+        "finite": "pass",
+        "telemetry_fresh": "skipped",
+        "armed_state": "pass",
+        "velocity_limit": "skipped",
+        "separation": "skipped",
+        "battery_reserve": "skipped"
+      }
+    },
+    "nan_target": {
+      "approved": false,
+      "reasons": [
+        "finite: target or speed is NaN/Inf",
+        "armed_state: UAV is not armed",
+        "geofence: target {'e': nan, 'n': 0, 'u': 30} outside 3000 m geofence",
+        "battery_reserve: remaining 320.0 Wh - return nan Wh < reserve 89.6 Wh"
+      ],
+      "checks": {
+        "uav_exists": "pass",
+        "authorization": "pass",
+        "not_expired": "pass",
+        "finite": "fail",
+        "telemetry_fresh": "pass",
+        "armed_state": "fail",
+        "altitude_limits": "pass",
+        "geofence": "fail",
+        "hazard_volume": "pass",
+        "velocity_limit": "pass",
+        "separation": "pass",
+        "battery_reserve": "fail"
+      }
+    },
+    "inf_target": {
+      "approved": false,
+      "reasons": [
+        "finite: target or speed is NaN/Inf",
+        "armed_state: UAV is not armed",
+        "geofence: target {'e': inf, 'n': 0, 'u': 30} outside 3000 m geofence",
+        "battery_reserve: remaining 320.0 Wh - return inf Wh < reserve 89.6 Wh"
+      ],
+      "checks": {
+        "uav_exists": "pass",
+        "authorization": "pass",
+        "not_expired": "pass",
+        "finite": "fail",
+        "telemetry_fresh": "pass",
+        "armed_state": "fail",
+        "altitude_limits": "pass",
+        "geofence": "fail",
+        "hazard_volume": "pass",
+        "velocity_limit": "pass",
+        "separation": "pass",
+        "battery_reserve": "fail"
+      }
+    },
+    "geofence_violation": {
+      "approved": false,
+      "reasons": [
+        "armed_state: UAV is not armed",
+        "geofence: target {'e': 3500.0, 'n': 0, 'u': 30} outside 3000 m geofence"
+      ],
+      "checks": {
+        "uav_exists": "pass",
+        "authorization": "pass",
+        "not_expired": "pass",
+        "finite": "pass",
+        "telemetry_fresh": "pass",
+        "armed_state": "fail",
+        "altitude_limits": "pass",
+        "geofence": "fail",
+        "hazard_volume": "pass",
+        "velocity_limit": "pass",
+        "separation": "pass",
+        "battery_reserve": "pass"
+      }
+    },
+    "altitude_violation": {
+      "approved": false,
+      "reasons": [
+        "armed_state: UAV is not armed",
+        "altitude_limits: target altitude 300.0 m outside [5.0, 120.0]"
+      ],
+      "checks": {
+        "uav_exists": "pass",
+        "authorization": "pass",
+        "not_expired": "pass",
+        "finite": "pass",
+        "telemetry_fresh": "pass",
+        "armed_state": "fail",
+        "altitude_limits": "fail",
+        "geofence": "pass",
+        "hazard_volume": "pass",
+        "velocity_limit": "pass",
+        "separation": "pass",
+        "battery_reserve": "pass"
+      }
+    },
+    "speed_violation": {
+      "approved": false,
+      "reasons": [
+        "armed_state: UAV is not armed",
+        "velocity_limit: speed 99.0 m/s > limit 20.0"
+      ],
+      "checks": {
+        "uav_exists": "pass",
+        "authorization": "pass",
+        "not_expired": "pass",
+        "finite": "pass",
+        "telemetry_fresh": "pass",
+        "armed_state": "fail",
+        "altitude_limits": "pass",
+        "geofence": "pass",
+        "hazard_volume": "pass",
+        "velocity_limit": "fail",
+        "separation": "pass",
+        "battery_reserve": "pass"
+      }
+    },
+    "stale_telemetry": {
+      "approved": false,
+      "reasons": [
+        "telemetry_fresh: last telemetry 10.0s ago",
+        "armed_state: UAV is not armed"
+      ],
+      "checks": {
+        "uav_exists": "pass",
+        "authorization": "pass",
+        "not_expired": "pass",
+        "finite": "pass",
+        "telemetry_fresh": "fail",
+        "armed_state": "fail",
+        "altitude_limits": "pass",
+        "geofence": "pass",
+        "hazard_volume": "pass",
+        "velocity_limit": "pass",
+        "separation": "pass",
+        "battery_reserve": "pass"
+      }
+    },
+    "unauthorized_arming_autonomy": {
+      "approved": false,
+      "reasons": [
+        "authorization: scope mission_autonomy not allowed for arm"
+      ],
+      "checks": {
+        "uav_exists": "pass",
+        "authorization": "fail",
+        "not_expired": "pass",
+        "finite": "pass",
+        "telemetry_fresh": "pass",
+        "armed_state": "pass",
+        "velocity_limit": "skipped",
+        "separation": "skipped",
+        "battery_reserve": "skipped"
+      }
+    },
+    "operator_arming_refused_by_hal": {
+      "approved": true,
+      "reasons": [],
+      "checks": {
+        "uav_exists": "pass",
+        "authorization": "pass",
+        "not_expired": "pass",
+        "finite": "pass",
+        "telemetry_fresh": "pass",
+        "armed_state": "pass",
+        "velocity_limit": "skipped",
+        "separation": "skipped",
+        "battery_reserve": "skipped"
+      },
+      "ack": {
+        "accepted": false,
+        "reason": "arming disabled by HAL policy (mavlink.allow_arming=false or hardware unconfirmed)"
+      }
+    },
+    "expired_setpoint": {
+      "approved": false,
+      "reasons": [
+        "not_expired: command expired at 13.0s (now 18.0s)",
+        "armed_state: UAV is not armed"
+      ],
+      "checks": {
+        "uav_exists": "pass",
+        "authorization": "pass",
+        "not_expired": "fail",
+        "finite": "pass",
+        "telemetry_fresh": "pass",
+        "armed_state": "fail",
+        "altitude_limits": "pass",
+        "geofence": "pass",
+        "hazard_volume": "pass",
+        "velocity_limit": "pass",
+        "separation": "pass",
+        "battery_reserve": "pass"
+      }
+    }
+  },
+  "failures": [],
+  "result": "PASS"
+}

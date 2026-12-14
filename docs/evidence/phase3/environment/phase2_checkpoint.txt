@@ -1,0 +1,3 @@
+timestamp: 20261212_073443
+zip: C:\Users\surya\AppData\Local\Temp\opencode\ss_drone_phase2_checkpoint_20261212_073443.zip
+bytes: 662084

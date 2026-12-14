@@ -1,0 +1,121 @@
+# SS Drone OS - default operating configuration
+# Backend, fleet characteristics, safety envelope, mesh radio and observability.
+# Mission-specific data lives in scenarios/*.yaml.
+
+backend:
+  type: simulation          # simulation | ardupilot | px4
+  seed: 42
+  dt_s: 1.0
+  position_noise_m: 0.0
+  mavlink:
+    connection: udp:127.0.0.1:14550
+    connections: {}
+    sitl: true
+    allow_arming: false      # hardware arming is refused unless explicitly enabled
+    heartbeat_timeout_s: 5.0
+    source_system: 255
+
+fleet:
+  base: { lat: 37.7749, lon: -122.4194, alt_msl: 15.0 }   # overridden by scenarios
+  pad_spacing_m: 15.0
+  uavs:
+    - id: scout-01
+      role: scout
+      max_speed_mps: 20
+      cruise_speed_mps: 12
+      max_altitude_m: 120
+      capacity_wh: 320
+      hover_power_w: 340
+      cruise_power_w: 470
+      reserve_fraction: 0.28
+      comms_range_m: 1500
+      charger: true
+    - id: scout-02
+      role: scout
+      max_speed_mps: 20
+      cruise_speed_mps: 12
+      max_altitude_m: 120
+      capacity_wh: 320
+      hover_power_w: 340
+      cruise_power_w: 470
+      reserve_fraction: 0.28
+      comms_range_m: 1500
+      charger: true
+    - id: scout-03
+      role: scout
+      max_speed_mps: 20
+      cruise_speed_mps: 12
+      max_altitude_m: 120
+      capacity_wh: 320
+      hover_power_w: 340
+      cruise_power_w: 470
+      reserve_fraction: 0.28
+      comms_range_m: 1500
+      charger: true
+    - id: relay-01
+      role: relay
+      max_speed_mps: 18
+      cruise_speed_mps: 10
+      max_altitude_m: 120
+      capacity_wh: 380
+      hover_power_w: 320
+      cruise_power_w: 430
+      reserve_fraction: 0.25
+      comms_range_m: 1800
+      charger: true
+    - id: relay-02
+      role: relay
+      max_speed_mps: 18
+      cruise_speed_mps: 10
+      max_altitude_m: 120
+      capacity_wh: 380
+      hover_power_w: 320
+      cruise_power_w: 430
+      reserve_fraction: 0.25
+      comms_range_m: 1800
+      charger: true
+    - id: carrier-01
+      role: carrier
+      max_speed_mps: 14
+      cruise_speed_mps: 9
+      max_altitude_m: 100
+      capacity_wh: 420
+      hover_power_w: 360
+      cruise_power_w: 500
+      reserve_fraction: 0.30
+      comms_range_m: 1200
+      charger: true
+
+safety:
+  max_altitude_m: 120
+  min_altitude_m: 5
+  min_separation_m: 12
+  max_speed_mps: 20
+  battery_reserve_fraction: 0.25
+  telemetry_stale_s: 3.0
+  command_ttl_s: 3.0
+  geofence_radius_m: 3000
+  autonomy_enabled: true
+  require_operator_for_arming: true
+  allow_emergency_without_operator: true
+
+mesh:
+  frequency_mhz: 915
+  tx_power_dbm: 20
+  tx_gain_dbi: 2
+  rx_gain_dbi: 2
+  rx_sensitivity_dbm: -110
+  path_loss_exponent: 2.7
+  shadow_sigma_db: 3.0
+  loss_curve_db: 6.0
+  max_retries: 5
+  ttl: 8
+  store_forward_max_age_s: 60
+  relay_handoff_margin_db: 4
+  relay_trigger_quality: 0.35
+
+observability:
+  audit_path: runs/audit.jsonl
+  metrics_path: runs/metrics.json
+  dashboard: true
+  dashboard_interval_s: 10

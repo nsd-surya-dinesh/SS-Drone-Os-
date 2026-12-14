@@ -1,0 +1,1099 @@
+{
+  "backend": "px4",
+  "controller_dt_s": 0.1,
+  "mission_id": "px4-live",
+  "preflight": {
+    "system_id": 1,
+    "component_id": 0,
+    "autopilot": "MAV_AUTOPILOT_PX4",
+    "firmware": "MAV_AUTOPILOT_PX4 1.14.3 [MAV_TYPE_QUADROTOR]",
+    "home_enu": {
+      "e": 0.007549550815466322,
+      "n": -1.433697019610769e-10,
+      "u": 1.3184562773146946e-10
+    },
+    "gps_valid": true,
+    "satellites": 10,
+    "position_enu": {
+      "e": 1.1760244601061176e-10,
+      "n": 1.364067350826531e-10,
+      "u": 0.002999998920705215
+    },
+    "geodetic": {
+      "lat": 47.3977419,
+      "lon": 8.5455939,
+      "alt_msl": 488.0029999995604
+    },
+    "roundtrip_error_m": 0.0,
+    "heartbeats": 5,
+    "armed": false
+  },
+  "armed_at_s": 6.999999999999991,
+  "offboard_at_s": 9.99999999999998,
+  "mission": {
+    "mission_id": "px4-live",
+    "status": "completed",
+    "started_at_s": 0.0,
+    "finished_at_s": 23.30000000000006,
+    "pois_total": 1,
+    "pois_observed": 1,
+    "coverage_pct": 100.0,
+    "completion_pct": 100.0,
+    "observations": 1,
+    "assignments": {},
+    "preemptions": 0,
+    "camera_detections": 0,
+    "abort_reason": ""
+  },
+  "rtl_at_s": 23.500000000000064,
+  "final": {
+    "mode": "LOITER",
+    "armed": false,
+    "landed_state": 1,
+    "altitude_m": 0.068,
+    "battery_pct": 67.0,
+    "mode_transitions": [
+      {
+        "t_s": 1.1,
+        "state": "LOITER:False",
+        "custom_mode": 50593792
+      },
+      {
+        "t_s": 7.0,
+        "state": "LOITER:True",
+        "custom_mode": 50593792
+      },
+      {
+        "t_s": 10.0,
+        "state": "OFFBOARD:True",
+        "custom_mode": 393216
+      },
+      {
+        "t_s": 23.5,
+        "state": "RTL:True",
+        "custom_mode": 84148224
+      },
+      {
+        "t_s": 70.8,
+        "state": "LOITER:False",
+        "custom_mode": 50593792
+      }
+    ],
+    "ack_records": [
+      {
+        "t_s": 0.2,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 511,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 512,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 0.2,
+        "command": 512,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 6.2,
+        "command": 400,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 9.3,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 23.4,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      },
+      {
+        "t_s": 23.4,
+        "command": 176,
+        "result": 0,
+        "progress": 0
+      }
+    ],
+    "offboard_setpoints": 117,
+    "offboard_losses": 0,
+    "command_acks": {
+      "176": 0,
+      "400": 0,
+      "511": 0,
+      "512": 0
+    },
+    "reconnects": 0
+  },
+  "max_altitude_m": 30.257,
+  "cases": {
+    "unauthorized_arm": {
+      "approved": false,
+      "reasons": [
+        "authorization: scope mission_autonomy not allowed for arm"
+      ]
+    },
+    "expired": {
+      "approved": false,
+      "reasons": [
+        "not_expired: command expired at 5.0s (now 6.0s)"
+      ]
+    },
+    "nan": {
+      "approved": false,
+      "reasons": [
+        "finite: target or speed is NaN/Inf",
+        "armed_state: UAV is not armed",
+        "geofence: target {'e': nan, 'n': 0, 'u': 20} outside 500 m geofence",
+        "battery_reserve: remaining 320.0 Wh - return nan Wh < reserve 80.0 Wh"
+      ]
+    },
+    "geofence": {
+      "approved": false,
+      "reasons": [
+        "armed_state: UAV is not armed",
+        "geofence: target {'e': 600.0, 'n': 0, 'u': 20} outside 500 m geofence"
+      ]
+    },
+    "operator_arm": {
+      "results": [
+        true
+      ]
+    }
+  },
+  "metrics": {
+    "time_s": 70.8,
+    "coverage_pct": 100.0,
+    "mission_completion_pct": 100.0,
+    "packet_delivery_ratio": 1.0,
+    "e2e_latency_mean_s": 0.0199999999999997,
+    "e2e_latency_p95_s": 0.02,
+    "min_uav_separation_m": null,
+    "current_min_separation_m": null,
+    "battery_consumed_wh": 105.6,
+    "relay_recovery_time_s": null,
+    "observations": 1,
+    "fault_events": 0,
+    "commands_sent": 120,
+    "commands_rejected": 2,
+    "commands_deferred": 0,
+    "packets_sent": 708,
+    "packets_delivered": 708,
+    "packets_queued": 0,
+    "active_uavs": 1,
+    "airborne_uavs": 0,
+    "samples": 708,
+    "min_uav_separation_over_mission_m": null
+  },
+  "audit": {
+    "ok": true,
+    "errors": []
+  },
+  "timeline": [
+    {
+      "t_s": 0.1,
+      "mode": "",
+      "armed": false,
+      "alt_m": 0.0,
+      "battery_pct": 100.0,
+      "gps": false,
+      "sats": 0,
+      "offboard_setpoints": 0,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 1.1,
+      "mode": "LOITER",
+      "armed": false,
+      "alt_m": -0.002,
+      "battery_pct": 100.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 0,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 2.1,
+      "mode": "LOITER",
+      "armed": false,
+      "alt_m": -0.002,
+      "battery_pct": 100.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 0,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 3.1,
+      "mode": "LOITER",
+      "armed": false,
+      "alt_m": 0.002,
+      "battery_pct": 100.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 0,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 4.1,
+      "mode": "LOITER",
+      "armed": false,
+      "alt_m": 0.005,
+      "battery_pct": 100.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 0,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 5.2,
+      "mode": "LOITER",
+      "armed": false,
+      "alt_m": 0.008,
+      "battery_pct": 100.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 0,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 6.3,
+      "mode": "LOITER",
+      "armed": false,
+      "alt_m": 0.0,
+      "battery_pct": 100.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 0,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 7.0,
+      "mode": "LOITER",
+      "armed": true,
+      "alt_m": -0.002,
+      "battery_pct": 100.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 1,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 8.1,
+      "mode": "LOITER",
+      "armed": true,
+      "alt_m": -0.007,
+      "battery_pct": 98.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 6,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 9.2,
+      "mode": "LOITER",
+      "armed": true,
+      "alt_m": -0.005,
+      "battery_pct": 97.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 12,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 10.0,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": 0.0,
+      "battery_pct": 97.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 16,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 11.1,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": -0.003,
+      "battery_pct": 100.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 21,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 12.2,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": 0.595,
+      "battery_pct": 100.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 27,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 13.3,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": 3.535,
+      "battery_pct": 100.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 32,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 14.4,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": 6.576,
+      "battery_pct": 99.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 38,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 15.5,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": 10.279,
+      "battery_pct": 97.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 43,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 16.6,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": 13.945,
+      "battery_pct": 95.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 51,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 17.7,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": 16.965,
+      "battery_pct": 94.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 62,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 18.8,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": 20.565,
+      "battery_pct": 91.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 73,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 19.8,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": 23.554,
+      "battery_pct": 90.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 83,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 20.8,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": 27.271,
+      "battery_pct": 92.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 93,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 21.8,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": 29.093,
+      "battery_pct": 86.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 103,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 22.8,
+      "mode": "OFFBOARD",
+      "armed": true,
+      "alt_m": 29.288,
+      "battery_pct": 85.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 113,
+      "assigned_poi": "px4-waypoint",
+      "mission": "running"
+    },
+    {
+      "t_s": 23.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.518,
+      "battery_pct": 83.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 24.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.907,
+      "battery_pct": 82.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 25.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 30.204,
+      "battery_pct": 80.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 26.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 30.243,
+      "battery_pct": 79.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 27.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 30.13,
+      "battery_pct": 76.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 28.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 30.03,
+      "battery_pct": 74.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 29.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.927,
+      "battery_pct": 73.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 30.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.77,
+      "battery_pct": 71.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 31.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.62,
+      "battery_pct": 70.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 32.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.598,
+      "battery_pct": 68.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 33.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.669,
+      "battery_pct": 66.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 34.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.746,
+      "battery_pct": 64.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 35.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.812,
+      "battery_pct": 63.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 36.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.88,
+      "battery_pct": 62.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 37.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.935,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 38.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.97,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 39.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.972,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 40.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 29.142,
+      "battery_pct": 60.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 41.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 27.568,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 42.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 25.996,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 43.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 24.51,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 44.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 23.038,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 45.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 21.553,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 46.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 20.065,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 47.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 18.589,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 48.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 17.145,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 49.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 15.416,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 50.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 13.932,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 51.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 12.441,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 52.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 11.267,
+      "battery_pct": 62.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 53.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 10.632,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 54.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 9.561,
+      "battery_pct": 60.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 55.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 8.204,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 56.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 7.046,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 57.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 6.128,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 58.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 5.345,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 59.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 4.647,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 60.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 3.966,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 61.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 3.275,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 62.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 2.58,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 63.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 1.881,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 64.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 1.037,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 65.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 0.337,
+      "battery_pct": 61.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 66.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": -0.227,
+      "battery_pct": 60.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 67.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": -0.255,
+      "battery_pct": 53.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 68.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": -0.146,
+      "battery_pct": 50.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 69.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": -0.034,
+      "battery_pct": 50.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 70.5,
+      "mode": "RTL",
+      "armed": true,
+      "alt_m": 0.055,
+      "battery_pct": 67.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    },
+    {
+      "t_s": 70.8,
+      "mode": "LOITER",
+      "armed": false,
+      "alt_m": 0.068,
+      "battery_pct": 67.0,
+      "gps": true,
+      "sats": 10,
+      "offboard_setpoints": 117,
+      "assigned_poi": null,
+      "mission": "completed"
+    }
+  ],
+  "failures": [],
+  "wall_time_s": 72.85,
+  "result": "PASS"
+}

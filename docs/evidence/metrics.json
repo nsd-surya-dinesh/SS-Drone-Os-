@@ -1,0 +1,286 @@
+{
+  "time_s": 713.0,
+  "backend": "simulation",
+  "hal": {},
+  "mission": {
+    "mission_id": "disaster-response-alpha",
+    "status": "completed",
+    "started_at_s": 0.0,
+    "finished_at_s": 564.0,
+    "pois_total": 9,
+    "pois_observed": 9,
+    "coverage_pct": 100.0,
+    "completion_pct": 100.0,
+    "observations": 9,
+    "assignments": {},
+    "preemptions": 0,
+    "camera_detections": 170,
+    "abort_reason": ""
+  },
+  "fleet": {
+    "time_s": 713.0,
+    "origin": {
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "alt_msl": 15.0
+    },
+    "base_enu": {
+      "e": 0.0,
+      "n": 0.0,
+      "u": 0.0
+    },
+    "uavs": {
+      "carrier-01": {
+        "position": {
+          "e": 16.021175360098393,
+          "n": -1.3705058140629056,
+          "u": 0.0
+        },
+        "mode": "landing",
+        "armed": true,
+        "battery_pct": 77.99,
+        "link_quality": 0.999,
+        "route_to_base": true,
+        "assigned_poi": null,
+        "fault_reason": null
+      },
+      "relay-01": {
+        "position": {
+          "e": 7.500000000000002,
+          "n": 12.990381056766578,
+          "u": 0.0
+        },
+        "mode": "fault",
+        "armed": false,
+        "battery_pct": 83.32,
+        "link_quality": 0.999,
+        "route_to_base": true,
+        "assigned_poi": null,
+        "fault_reason": null
+      },
+      "relay-02": {
+        "position": {
+          "e": -7.4999999999999964,
+          "n": 12.99038105676658,
+          "u": 0.0
+        },
+        "mode": "standby",
+        "armed": false,
+        "battery_pct": 83.32,
+        "link_quality": 0.999,
+        "route_to_base": true,
+        "assigned_poi": null,
+        "fault_reason": null
+      },
+      "scout-01": {
+        "position": {
+          "e": -15.0,
+          "n": 1.7763568394002505e-15,
+          "u": 0.0
+        },
+        "mode": "charging",
+        "armed": true,
+        "battery_pct": 77.59,
+        "link_quality": 0.999,
+        "route_to_base": true,
+        "assigned_poi": null,
+        "fault_reason": null
+      },
+      "scout-02": {
+        "position": {
+          "e": -7.500000000000007,
+          "n": -12.990381056766577,
+          "u": 0.0
+        },
+        "mode": "charging",
+        "armed": true,
+        "battery_pct": 94.17,
+        "link_quality": 0.999,
+        "route_to_base": true,
+        "assigned_poi": null,
+        "fault_reason": null
+      },
+      "scout-03": {
+        "position": {
+          "e": 6.291837910914067,
+          "n": -12.016469827499886,
+          "u": 0.0
+        },
+        "mode": "charging",
+        "armed": true,
+        "battery_pct": 13.65,
+        "link_quality": 0.999,
+        "route_to_base": true,
+        "assigned_poi": null,
+        "fault_reason": null
+      }
+    },
+    "pois": {
+      "poi-bridge-01": {
+        "position": {
+          "e": -581.4226495519576,
+          "n": 566.0819770892634,
+          "u": -5.051662412502992
+        },
+        "priority": 7,
+        "urgent": false
+      },
+      "poi-comms-01": {
+        "position": {
+          "e": -52.85316822334477,
+          "n": 1121.0269696949536,
+          "u": 9.9009749077768
+        },
+        "priority": 6,
+        "urgent": false
+      },
+      "poi-fire-01": {
+        "position": {
+          "e": 387.61048523548266,
+          "n": 677.064146555491,
+          "u": 4.95219462487961
+        },
+        "priority": 9,
+        "urgent": false
+      },
+      "poi-medical-01": {
+        "position": {
+          "e": 651.9691895526427,
+          "n": -321.8524832371153,
+          "u": 2.958575468802138
+        },
+        "priority": 8,
+        "urgent": false
+      },
+      "poi-power-01": {
+        "position": {
+          "e": 123.35208988192316,
+          "n": -765.8466388818758,
+          "u": -1.0473058197629825
+        },
+        "priority": 5,
+        "urgent": false
+      },
+      "poi-ridge-01": {
+        "position": {
+          "e": 828.2580003218965,
+          "n": -1098.7873533078157,
+          "u": 24.85136475625984
+        },
+        "priority": 3,
+        "urgent": false
+      },
+      "poi-shelter-01": {
+        "position": {
+          "e": -493.3949156550027,
+          "n": -543.8479136214316,
+          "u": -3.0423144234795245
+        },
+        "priority": 6,
+        "urgent": false
+      },
+      "poi-trapped-01": {
+        "position": {
+          "e": -317.12710781479626,
+          "n": 899.0459743818062,
+          "u": 0.9285757388061029
+        },
+        "priority": 10,
+        "urgent": true
+      },
+      "poi-water-01": {
+        "position": {
+          "e": -933.8501805979175,
+          "n": 122.14454281515607,
+          "u": -6.069451483460455
+        },
+        "priority": 4,
+        "urgent": false
+      }
+    },
+    "hazards": {
+      "nfz-fire-plume": {
+        "center": {
+          "e": 299.52502885955596,
+          "n": 455.07478319668166,
+          "u": -0.023306602609125093
+        },
+        "radius_m": 120.0,
+        "kind": "no_fly"
+      },
+      "obs-tower": {
+        "center": {
+          "e": -405.2724969055313,
+          "n": -210.87571833218271,
+          "u": -0.016355763150002645
+        },
+        "radius_m": 70.0,
+        "kind": "obstacle"
+      }
+    }
+  },
+  "metrics": {
+    "time_s": 713.0,
+    "coverage_pct": 100.0,
+    "mission_completion_pct": 100.0,
+    "packet_delivery_ratio": 0.9888,
+    "e2e_latency_mean_s": 0.5112529550827423,
+    "e2e_latency_p95_s": 1.02,
+    "min_uav_separation_m": 15.0,
+    "current_min_separation_m": null,
+    "battery_consumed_wh": 585.87,
+    "relay_recovery_time_s": null,
+    "observations": 9,
+    "fault_events": 5,
+    "commands_sent": 904,
+    "commands_rejected": 32,
+    "commands_deferred": 0,
+    "packets_sent": 4278,
+    "packets_delivered": 4230,
+    "packets_queued": 0,
+    "active_uavs": 6,
+    "airborne_uavs": 0,
+    "samples": 713,
+    "min_uav_separation_over_mission_m": 15.0
+  },
+  "mesh": {
+    "nodes": 7,
+    "healthy_nodes": 7,
+    "queued_packets": 0,
+    "unique_sent": 4278,
+    "delivered": 4230,
+    "pdr": 0.9887798036465638,
+    "duplicate_deliveries": 0,
+    "ttl_drops": 48,
+    "no_route_drops": 0,
+    "latency": {
+      "count": 4230.0,
+      "mean_s": 0.5112529550827423,
+      "p95_s": 1.02,
+      "max_s": 60.02
+    }
+  },
+  "relays": {
+    "handoff": null,
+    "recovery_times_s": [],
+    "mean_recovery_s": null
+  },
+  "faults": {
+    "fault_events": 5,
+    "by_kind": {
+      "comm_lost": 1,
+      "heartbeat_lost": 1,
+      "critical_battery": 1,
+      "autopilot_fault": 1,
+      "relay_lost": 1
+    },
+    "rtb_decisions": 3,
+    "ground_transitions": 3
+  },
+  "safety": {
+    "hardware_backend": false,
+    "hardware_confirmed": false,
+    "autonomy_enabled": true,
+    "autonomous_arming": true
+  }
+}

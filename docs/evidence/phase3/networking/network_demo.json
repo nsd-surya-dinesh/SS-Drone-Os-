@@ -1,0 +1,36 @@
+{
+  "result": "PASS",
+  "events_sent": 3,
+  "events_received_initial": 3,
+  "delivery_latency_ms": [
+    9.2,
+    10.3,
+    11.8
+  ],
+  "health_source": {
+    "pi-4-001": {
+      "kind": "register",
+      "device_id": "pi-4-001",
+      "role": "companion",
+      "model_version": "synthetic-shape-v0",
+      "source_type": "RECORDED_VIDEO"
+    }
+  },
+  "review_status": "CONFIRMED",
+  "rendered_events": [
+    "[RECORDED_VIDEO] net-e001 PERSON_DETECTED class=person conf=0.90 track=None box=none loc=37.774900,-122.419400 review=PENDING model=test-v0",
+    "[RECORDED_VIDEO] net-e002 PERSON_DETECTED class=person conf=0.90 track=None box=none loc=37.774900,-122.419400 review=PENDING model=test-v0",
+    "[RECORDED_VIDEO] net-e003 PERSON_DETECTED class=person conf=0.90 track=None box=none loc=37.774900,-122.419400 review=PENDING model=test-v0"
+  ],
+  "queued_while_offline": 1,
+  "client_diagnostics": {
+    "connected": true,
+    "error": "",
+    "reconnects": 0,
+    "queued": 0
+  },
+  "delivered_after_reconnect": true,
+  "reconnects": 1,
+  "video_endpoint": "/video/annotated (authenticated MJPEG)",
+  "flight_command_endpoints": 0
+}

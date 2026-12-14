@@ -1,0 +1,3 @@
+timestamp: 20261211_114945
+zip: C:\Users\surya\AppData\Local\Temp\opencode\ss_drone_baseline_20261211_114945.zip
+bytes: 639549

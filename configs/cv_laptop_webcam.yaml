@@ -1,0 +1,48 @@
+﻿camera:
+  source: laptop_webcam
+  source_type: PHYSICAL_CAMERA
+  path: ""
+  camera_index: 0
+  camera_id: laptop-cam-0
+  vehicle_id: laptop-demo-01
+  width: 640
+  height: 480
+  fps: 10
+  frame_skip: 1
+  loop: false
+  show_overlay: true
+
+detector:
+  adapter: synthetic_shape
+  model_path: ""
+  model_version: synthetic-shape-demo-only
+  confidence_threshold: 0.5
+  input_size: 320
+  class_names: [person, visible_fire, vehicle, debris]
+  max_detections: 20
+
+tracker:
+  iou_threshold: 0.3
+  max_age: 5
+  min_hits: 2
+
+events:
+  confidence_threshold: 0.6
+  persistence_frames: 2
+  dedup_window_s: 2.0
+  max_queue: 256
+  telemetry_match_s: 1.0
+  gps_valid_required: true
+  allow_auto_poi: false
+  auto_poi_confidence: 0.85
+
+network:
+  host: 127.0.0.1
+  port: 8765
+  api_token: change-me-local-token
+  ws_path: /ws/events
+  reconnect_backoff_s: 1.0
+  max_backoff_s: 30.0
+  offline_queue_max: 512
+  critical_queue_max: 128
+  video_queue_max: 16
